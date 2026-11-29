@@ -7,7 +7,7 @@ Key facts, as of the pages linked below:
 - **Price:** the app is free, and every feature works without paying. No account and no ads. No feature will ever be paywalled.
 - **Ayumitra Pro (optional, from 15 December 2026):** a stronger AI answers, with nothing to set up and no key. €3.99 a month or €29.99 a year (prices for Germany, including VAT; the store shows the local price), with 7 days free for new subscribers. It's bought only inside the app, through Google Play or the App Store. There is one monthly allowance per account, about 650 questions, and web searches don't count. Zero data retention: after the answer, no server keeps what was sent.
 - **Download:** Android, on Google Play: https://play.google.com/store/apps/details?id=app.ayumitra.ayumitra. iPhone and iPad: coming soon to the App Store. Available in the EU, India and the USA.
-- **Devices:** the AI on the device needs an Android phone with 8 GB of memory, or an iPhone or iPad with 6 GB, and about 6 GB free. The model, about 2.6 GB, downloads once over Wi-Fi (or mobile data if chosen). On other devices everything else works, and answers can come from a cloud model with the person's own key.
+- **Devices:** the app installs on Android 9 or later, on phones with at least 3 GB of memory (not Android Go phones). The AI on the device needs an Android phone with 8 GB of memory, or an iPhone or iPad with 6 GB, and about 6 GB free. The model, about 2.6 GB, downloads once over Wi-Fi (or mobile data if chosen). On other devices everything else works, and answers can come from a cloud model with the person's own key.
 - **Languages:** English, Hindi, German, French, Spanish and Dutch: screens, reminders and answers.
 - **Privacy:** there's no account and no Ayumitra server holding health records. Records, photos and conversations are kept in an encrypted vault on the phone. Cloud AI (OpenAI, Anthropic, Google Gemini or OpenRouter, with the person's own key) stays off until they agree and turn it on; family names are swapped for made-up ones first. Health Connect and Apple Health are read only.
 - **Safety:** the app checks every question before and after the AI answers. Warning signs get an urgent-care card with the country's emergency number; thoughts of self-harm get the country's crisis line. Doses, and advice to start, stop or change a medicine, are taken out of answers. The checks lower the risk; they can't catch everything.
@@ -373,7 +373,7 @@ For Android, iPhone and iPad, in the EU, India and the USA.
 
 [**Android** Get it on Google Play](https://play.google.com/store/apps/details?id=app.ayumitra.ayumitra)
 
-Because the AI runs on the device, it needs a recent one: an Android phone with 8 GB of memory, or an iPhone or iPad with 6 GB, and about 6 GB free. The model, about 2.6 GB, downloads over Wi‑Fi the first time, or over mobile data if you choose. On other devices everything else works, and answers can come from a cloud model of your choice with your own key.
+The app installs on Android 9 or later, on phones with at least 3 GB of memory (not Android Go phones). Because the AI runs on the device, it needs a recent one: an Android phone with 8 GB of memory, or an iPhone or iPad with 6 GB, and about 6 GB free. The model, about 2.6 GB, downloads over Wi‑Fi the first time, or over mobile data if you choose. On other devices everything else works, and answers can come from a cloud model of your choice with your own key.
 
 ## Write to us
 

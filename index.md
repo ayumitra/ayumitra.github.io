@@ -309,7 +309,7 @@ For Android, iPhone and iPad, in the EU, India and the USA.
 
 [**Android** Get it on Google Play](https://play.google.com/store/apps/details?id=app.ayumitra.ayumitra)
 
-Because the AI runs on the device, it needs a recent one: an Android phone with 8 GB of memory, or an iPhone or iPad with 6 GB, and about 6 GB free. The model, about 2.6 GB, downloads over Wi‑Fi the first time, or over mobile data if you choose. On other devices everything else works, and answers can come from a cloud model of your choice with your own key.
+The app installs on Android 9 or later, on phones with at least 3 GB of memory (not Android Go phones). Because the AI runs on the device, it needs a recent one: an Android phone with 8 GB of memory, or an iPhone or iPad with 6 GB, and about 6 GB free. The model, about 2.6 GB, downloads over Wi‑Fi the first time, or over mobile data if you choose. On other devices everything else works, and answers can come from a cloud model of your choice with your own key.
 
 ## Write to us
 
