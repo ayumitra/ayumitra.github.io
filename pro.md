@@ -95,7 +95,7 @@ The app picks the parts of the records the question needs and sends only those, 
 
 ### A model answers, chosen by how hard the question is
 
-Through our server in Frankfurt, the question goes to the model for its level, listed below. Each is run by a company that keeps nothing after the answer and doesn’t train AI on it. If that model fails or is busy, its backup answers.
+Through our server in Frankfurt, the question goes to the model for its level, listed below. Each is run by a company that keeps nothing after the answer and doesn’t train AI on it; on Amazon Bedrock, our account is set to keep nothing. If that model fails or is busy, its backup answers.
 
 ### Checked again on your phone
 
@@ -109,15 +109,15 @@ The answer is saved on your phone, in its encrypted vault. Our server keeps no q
 
 ### Easy questions
 
-AnswersGPT-6 Luna (OpenAI), run by Microsoft Azure, through OpenRouter.
+AnswersClaude Haiku 5.5 (Anthropic), answering straight away, run by Amazon Web Services on Amazon Bedrock in the EU. Anthropic receives nothing.
 
-BackupDeepSeek V4.1 Flash (DeepSeek), through OpenRouter.
+BackupGPT-6 Luna (OpenAI), run by Microsoft Azure, through OpenRouter.
 
 ### Medium questions
 
-AnswersGLM-5.3 Flash (Z.ai), through OpenRouter.
+AnswersClaude Haiku 5.5, thinking before it answers, on Amazon Bedrock in the EU.
 
-BackupGPT-6 Luna.
+BackupGPT-6 Luna, through OpenRouter.
 
 ### Hard questions and Think deeper
 
