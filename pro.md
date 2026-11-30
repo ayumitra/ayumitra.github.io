@@ -141,7 +141,7 @@ BackupNone on our side: the app says so and offers another way to read it.
 
 AnswersA decision model by Perplexity AI, through OpenRouter, in the USA.
 
-BackupNone needed: without it, the app goes on with its own checks.
+BackupAfter agreeing to Pro’s terms version 3: Microsoft’s decision model, run by Microsoft Azure, through OpenRouter, so that decision may come from any Azure region worldwide. Without either, the app goes on with its own checks.
 
 OpenRouter, Inc. (USA) passes each request only to companies that keep nothing after the answer. Models change as better ones come; when they do, this page and the [privacy policy](https://ayumitra.app/privacy.md#pro) change first. Checked on 30 November 2026.
 
