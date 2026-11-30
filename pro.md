@@ -111,7 +111,7 @@ The answer is saved on your phone, in its encrypted vault. Our server keeps no q
 
 AnswersGPT-6 Luna (OpenAI), run by Microsoft Azure, through OpenRouter.
 
-BackupMiniMax M3.1 Flash (MiniMax), through OpenRouter.
+BackupDeepSeek V4.1 Flash (DeepSeek), through OpenRouter.
 
 ### Medium questions
 
