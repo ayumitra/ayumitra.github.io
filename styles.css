@@ -788,6 +788,15 @@ p { text-wrap: pretty; }
 .pro .privacy .facts a { color: var(--on-band); text-underline-offset: 3px; }
 .pro .privacy :focus-visible { outline-color: var(--on-band); }
 
+/* How Pro answers (owner, 30 November 2026: full transparency): the steps
+   in order, then who answers what, in the comparison rows' look. */
+.pro-how { padding-block: 104px 0; }
+.pro-how .pro-how-steps { max-width: 46rem; margin-top: 0; }
+.pro-how .pro-how-steps a { color: var(--primary); text-underline-offset: 3px; }
+.pro-how-title { margin: 48px 0 20px; font-family: var(--display); font-weight: 500; font-size: clamp(1.6rem, 2.6vw, 2.1rem); letter-spacing: -0.012em; }
+.pro-models li { grid-template-columns: minmax(180px, 1fr) minmax(0, 1.6fr) minmax(0, 1fr); }
+.pro-how-note { max-width: 46rem; margin: 20px 0 0; color: var(--ink-soft); font-size: 15px; }
+.pro-how-note a { color: var(--primary); text-underline-offset: 3px; }
 .pro-free { padding-block: 104px 40px; }
 .pro-why { padding-block: 64px 40px; }
 .pro-compare { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-strong); }
@@ -823,6 +832,8 @@ p { text-wrap: pretty; }
   .pro-compare li { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 20px; }
   .pro-compare h3 { grid-column: 1 / -1; }
   .pro-free { padding-top: 80px; }
+  .pro-how { padding-top: 80px; }
+  .pro-models li { grid-template-columns: minmax(0, 1fr); }
   .pro-why { padding-top: 48px; }
 }
 

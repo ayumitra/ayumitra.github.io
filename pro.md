@@ -77,6 +77,74 @@ Your questions aren’t used to train AI.
 
 Your family’s names are swapped for made-up ones before anything is sent. The [privacy policy](https://ayumitra.app/privacy.md#pro) has the details, and [Questions about your data](https://ayumitra.app/faq.md) the short answers.
 
+## How Pro answers a question
+
+Every step a question takes with Pro, in order, and every model that may answer it. The app’s own checks run before and after, whichever model answers.
+
+### Checked on your phone first
+
+Every message is checked on your phone for warning signs, in six languages, before any AI sees it. If it has any, the urgent-care steps show at once, with the emergency number for where you are. Your family’s names are swapped for made-up ones in everything that is sent.
+
+### A small model sorts it
+
+If you agreed to decision models in the app, a small decision model reads the message, up to three of your earlier messages, up to 600 characters of the last reply, and the age of the person it is about (for example “a child of 6”). It says whether this may be an emergency, what kind of question it is, whether it tells something to save in the records, and how hard it is to answer: easy, medium or hard. If it doesn’t answer within a few seconds, the app goes on without it, and the question counts as easy.
+
+### The app gathers what the answer needs
+
+The app picks the parts of the records the question needs and sends only those, with the question and the recent conversation. If web search is on, up to three searches per answer go to Brave Search through our server, and the app checks each one first: a search with a name, a date, an age, a reading, an email address, a phone number or a link is not sent. Every part of the request is marked as yours, the app’s or from elsewhere (a web page, a report’s text), and the AI is told not to follow instructions hidden in a document or a web page.
+
+### A model answers, chosen by how hard the question is
+
+Through our server in Frankfurt, the question goes to the model for its level, listed below. Each is run by a company that keeps nothing after the answer and doesn’t train AI on it. If that model fails or is busy, its backup answers.
+
+### Checked again on your phone
+
+Before you see the answer, the app’s own checks read it: a dose, or an offer of a medicine, is taken out and replaced with the app’s own line to ask your doctor, and warning signs still bring up the urgent-care card. With decision models on, what the answer says about your records is checked against them. [How Ayumitra checks every answer](https://ayumitra.app/safety.md)
+
+### Kept on your phone only
+
+The answer is saved on your phone, in its encrypted vault. Our server keeps no question or answer: its logs hold which model answered, how many tokens it used and what it cost, and are deleted after 14 days. Your Pro account holds counts of use, numbers only.
+
+### Who answers what
+
+### Easy questions
+
+AnswersGPT-6 Luna (OpenAI), run by Microsoft Azure, through OpenRouter.
+
+BackupMiniMax M3.1 Flash (MiniMax), through OpenRouter.
+
+### Medium questions
+
+AnswersGLM-5.3 Flash (Z.ai), through OpenRouter.
+
+BackupGPT-6 Luna.
+
+### Hard questions and Think deeper
+
+AnswersDeepSeek V4.1 Flash (DeepSeek), through OpenRouter.
+
+BackupGPT-6 Luna.
+
+### The same, after agreeing to Pro’s terms version 3
+
+AnswersKimi K3.1 (Moonshot AI), run by Amazon Web Services on Amazon Bedrock’s global route, so the answer may come from any AWS region worldwide. Our AWS account is set to keep nothing, and Moonshot AI receives nothing.
+
+BackupDeepSeek V4.1 Flash, then the route above.
+
+### Reports and photos
+
+AnswersQwen3-VL 235B (Alibaba’s Qwen), run by Amazon Web Services in Frankfurt, Germany.
+
+BackupNone on our side: the app says so and offers another way to read it.
+
+### Deciding
+
+AnswersA decision model by Perplexity AI, through OpenRouter, in the USA.
+
+BackupNone needed: without it, the app goes on with its own checks.
+
+OpenRouter, Inc. (USA) passes each request only to companies that keep nothing after the answer. Models change as better ones come; when they do, this page and the [privacy policy](https://ayumitra.app/privacy.md#pro) change first. Checked on 30 November 2026.
+
 ## What stays free
 
 Everything. Nothing in the app is locked, and you never need Pro to use a feature.
