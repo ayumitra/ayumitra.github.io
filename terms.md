@@ -5,9 +5,9 @@ URL: https://ayumitra.app/terms.html
 
 # Terms of use
 
-These terms cover the Ayumitra app and Ayumitra Pro, the optional subscription. [Nutzungsbedingungen auf Deutsch]
+These terms cover the Ayumitra app and Ayumitra Pro, the optional service you can try for free or subscribe to. [Nutzungsbedingungen auf Deutsch]
 
-Last updated: 17 November 2026
+Last updated: 30 November 2026
 
 ## Who we are
 
@@ -30,6 +30,8 @@ Full details are in the [Impressum](https://ayumitra.app/impressum.md). “We”
 - Ayumitra is not a doctor and not a medical device. Its AI answers can be wrong.
 
 - You must be 16 or older to use Ayumitra.
+
+- You can try Ayumitra Pro for free each month with an email address, without buying anything.
 
 - Ayumitra Pro is an optional subscription, bought and cancelled through the App Store or Google Play. You can cancel at any time; Pro then runs until the time you paid for ends.
 
@@ -64,6 +66,10 @@ There is one plan, **Ayumitra Pro**, paid monthly or yearly. It belongs to your 
 **Every profile, any device.** Pro answers for every profile in the app, on every phone or tablet signed in to your Pro account. You can sign in on as many as you like, and so can anyone you give the sign-in code to, such as your partner. Everyone signed in shares the account’s monthly allowance (see Fair use below).
 
 If you need Pro for a company, a clinic or a care home, write to us through the [contact form](https://ayumitra.app/contact.md).
+
+### Trying Pro for free
+
+Anyone can try Pro for free after signing in with an email address, with no card and no purchase. Every Pro account gets a free allowance of AI use each month (at present 50 requests to the AI model and 150 to the decision model, within a cost limit), counted from your first sign-in; the app shows how much is used. When it is used up, Pro answers again the next month, or at once if you subscribe. The free allowance is never charged and never turns into a subscription by itself. We may change or end it. There is one free allowance per email address; making extra addresses to get more is not allowed.
 
 ### Price, free trial and renewal
 
@@ -149,7 +155,7 @@ Write to [support@ayumitra.app](mailto:support@ayumitra.app). Please leave out h
 
 ## Nutzungsbedingungen (Deutsch)
 
-Diese Bedingungen gelten für die App Ayumitra und für Ayumitra Pro, das freiwillige Abonnement. Stand: 14. November 2026.
+Diese Bedingungen gelten für die App Ayumitra und für Ayumitra Pro, den freiwilligen Dienst, den Sie kostenlos ausprobieren oder abonnieren können. Stand: 30. November 2026.
 
 ### Wer wir sind
 
@@ -172,6 +178,8 @@ Alle Angaben stehen im [Impressum](https://ayumitra.app/impressum.md). „Wir“
 - Ayumitra ist kein Arzt und kein Medizinprodukt. Die Antworten der KI können falsch sein.
 
 - Sie müssen mindestens 16 Jahre alt sein, um Ayumitra zu nutzen.
+
+- Sie können Ayumitra Pro jeden Monat kostenlos mit einer E-Mail-Adresse ausprobieren, ohne etwas zu kaufen.
 
 - Ayumitra Pro ist ein freiwilliges Abonnement. Sie kaufen und kündigen es über den App Store oder Google Play. Sie können jederzeit kündigen; Pro läuft dann weiter, bis die bezahlte Zeit endet.
 
@@ -206,6 +214,10 @@ Es gibt einen Tarif, **Ayumitra Pro**, monatlich oder jährlich bezahlt. Er geh�
 **Jedes Profil, jedes Gerät.** Pro antwortet für jedes Profil in der App, auf jedem Telefon und Tablet, das in Ihrem Pro-Konto angemeldet ist. Sie können sich auf beliebig vielen anmelden, ebenso jede Person, der Sie den Anmeldecode geben, etwa Ihre Partnerin oder Ihr Partner. Alle Angemeldeten teilen sich das monatliche Kontingent des Kontos (siehe „Faire Nutzung“ unten).
 
 Wenn Sie Pro für ein Unternehmen, eine Praxis oder ein Pflegeheim brauchen, schreiben Sie uns über das [Kontaktformular](https://ayumitra.app/contact.md) (auf Englisch).
+
+### Pro kostenlos ausprobieren
+
+Jede Person kann Pro kostenlos ausprobieren, nach der Anmeldung mit einer E-Mail-Adresse, ohne Karte und ohne Kauf. Jedes Pro-Konto erhält jeden Monat ein kostenloses Kontingent an KI-Nutzung (derzeit 50 Anfragen an das KI-Modell und 150 an das Entscheidungsmodell, innerhalb einer Kostengrenze), gezählt ab Ihrer ersten Anmeldung; die App zeigt, wie viel davon verbraucht ist. Ist es verbraucht, antwortet Pro im nächsten Monat wieder, oder sofort, wenn Sie abonnieren. Das kostenlose Kontingent wird nie berechnet und wird nie von selbst zu einem Abonnement. Wir können es ändern oder beenden. Es gibt ein kostenloses Kontingent je E-Mail-Adresse; zusätzliche Adressen nur dafür anzulegen, ist nicht erlaubt.
 
 ### Preis, Probezeit und Verlängerung
 

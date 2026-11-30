@@ -5,9 +5,9 @@ URL: https://ayumitra.app/privacy.html
 
 # Privacy policy
 
-Ayumitra keeps your family’s health records on your phone, encrypted. They are never sent to us, unless you email us something yourself or use Ayumitra Pro, the optional subscription. This page explains what that means for the app and for this website.
+Ayumitra keeps your family’s health records on your phone, encrypted. They are never sent to us, unless you email us something yourself or use Ayumitra Pro, the optional service you can try for free or subscribe to. This page explains what that means for the app and for this website.
 
-Last updated: 24 November 2026
+Last updated: 30 November 2026
 
 ## Who is responsible
 
@@ -23,13 +23,13 @@ Full details are in the [Impressum](https://ayumitra.app/impressum.md).
 
 ## In short
 
-- Unless you subscribe to Ayumitra Pro, there is no Ayumitra account and no Ayumitra server that receives your health records. We don’t share or sell them.
+- Unless you use Ayumitra Pro (free to try, or as a subscription), there is no Ayumitra account and no Ayumitra server that receives your health records. We don’t share or sell them.
 
 - With Ayumitra Pro, what you send to the assistant goes through our server to AI models that answer, some of them outside the EU, and is not kept after the answer. The Pro account holds your email address, not your records.
 
 - The app stores everything in an encrypted vault on your phone or tablet, and on a device that can run it, its AI runs there too.
 
-- The app contacts other companies only for what you choose: downloading its AI model, built-in web search if you turn it on, a cloud AI model or web search with your own key, a decision model when a cloud model or Pro answers, looking up a packaged food by its barcode or a US medicine pack by its product number, importing from Health Connect or Apple Health, and health advice for a country you travel to. Each is described below.
+- The app contacts other companies only for what you choose: downloading its AI models, built-in web search if you turn it on, a cloud AI model or web search with your own key, a decision model when a cloud model or Pro answers, looking up a packaged food by its barcode or a US medicine pack by its product number, importing from Health Connect or Apple Health, and health advice for a country you travel to. Each is described below.
 
 - Web searches never include the names of the people in your profiles, dates, ages, readings, email addresses, phone numbers or links: the app checks every search before it is sent and withholds one that has any of these.
 
@@ -47,9 +47,9 @@ Profiles, reports, scans and photos, conversations, measurements, medicines, vac
 
 On a phone or tablet that can run it, reading reports and answering questions happens on the device with an on-device model, and works without a connection. On one that can’t, the app keeps working without it, and answers come only from a cloud AI model you turn on (below).
 
-### Downloading the AI model
+### Downloading the AI models
 
-The first time you set up Ayumitra, it downloads its model files (about 2.6 GB and 165 MB) from Hugging Face, Inc. (USA). Like any download, this shares your phone’s IP address and the request with Hugging Face, which may process it in the USA. No health data, name or other record is sent. The legal basis is Art. 6(1)(b) GDPR: the download is needed for the app to work.
+The first time you set up Ayumitra, it downloads its model files (about 2.6 GB and 165 MB) from Hugging Face, Inc. (USA). Like any download, this shares your phone’s IP address and the request with Hugging Face, which may process it in the USA. No health data, name or other record is sent. If you use voice notes, the app also downloads a speech model once (about 682 MB) from Hugging Face in the same way, on Wi‑Fi unless you choose mobile data too. The legal basis is Art. 6(1)(b) GDPR: the download is needed for the app, or for voice notes, to work.
 
 ### A cloud AI model, only if you turn it on
 
@@ -61,15 +61,17 @@ When a cloud model or Ayumitra Pro answers, the app first asks a small decision 
 
 For each message, the app sends the message, up to three of your messages before it, up to 600 characters of the previous reply, and the age of the person it is about (for example “a child of 6”) with whether they are pregnant. To check an answer, it sends the answer’s sentences that name a condition, a medicine, an allergy or a result. In a memory update, and about once a week on its own, it also checks whether saved health details not mentioned for a month are still current, so each of those details, its dates and the words it was saved from are sent too. What is over is archived on your phone, never deleted: kept out of everyday answers, looked at only when a question about the past searches your records, and you can put any of it back or turn this off (Health memory › Archived). Long-term conditions, medicines still taken, allergies, vaccines and results are never archived, and the weekly check uses only the decision model. With the AI on your phone alone, the AI on your phone does this, and nothing is sent. The privacy shield replaces names as it does for any other request, and you can see what was sent. Without Pro, this goes from your phone to OpenRouter, Inc. (USA) under your own OpenRouter key, even when another provider answers your questions, and OpenRouter passes it on to the company that runs the decision model you chose (by default Perplexity AI, Inc., USA). With Pro, it goes through our server to OpenRouter in the same way, to a decision model we choose in one of the places listed under [Ayumitra Pro]. Every decision request asks OpenRouter to use only companies that don’t keep or train on what is sent; if none can take it, it is passed on to no one and the app decides without it. Without Pro, these companies may process the data in the USA, or elsewhere for a decision model you add yourself. The legal basis is your explicit consent (Art. 6(1)(a) and Art. 9(2)(a) GDPR). You can withdraw it at any time by turning decision models off; nothing more is sent for decisions from then on.
 
-### Ayumitra Pro, only if you subscribe
+### Ayumitra Pro, only if you use it
 
-Ayumitra Pro is an optional subscription, described in the [terms](https://ayumitra.app/terms.md). Without it, nothing in this section applies.
+Ayumitra Pro is optional: you can try it for free each month after signing in with your email address, or subscribe. Both are described in the [terms](https://ayumitra.app/terms.md). Without Pro, nothing in this section applies.
 
 - **What you send.** The questions, reports and photos you send to the assistant go from your phone through our server to AI models that answer. Pro’s [decision step] also goes through our server. Before anything is sent, the names of the people in your profiles are replaced with made-up ones, as for any cloud request.
 
 - **Where it may go.** Pro sends what you send only to AI models and decision models run by companies that keep nothing after the answer and don’t use it to train AI models (zero data retention). They may run in the EU, the UK, Switzerland, the USA, Canada, Japan, Singapore, India or Australia. At present, reports and photos are read by a model hosted by our cloud provider in the EU. Questions go through OpenRouter, Inc. (USA) to models run by companies that keep nothing after the answer: OpenAI’s GPT-6 Luna, run by Microsoft Azure, answers most of them, and Z.ai’s GLM and DeepSeek’s models answer harder ones; another of these, or MiniMax’s model, answers when one can’t. Decisions are made by Perplexity AI, Inc. in the USA, through OpenRouter. Web search is separate (below).
 
-- **The Pro account.** It holds your email address, your plan and its state, and this month’s counts of requests and web searches. It holds no health records and nothing about the people in your profiles. Every phone or tablet signed in to the account has a sign-in session on our server, kept only as a one-way fingerprint.
+- **The Pro account.** It holds your email address, your plan and its state, and this month’s counts of requests and web searches. For our own overview of what the service uses and costs, it also keeps these counts for this calendar month and the one before, as numbers only. It holds no health records and nothing about the people in your profiles. Every phone or tablet signed in to the account has a sign-in session on our server, kept only as a one-way fingerprint.
+
+- **Trying Pro for free.** You sign in with your email address and a code; no card and no purchase are needed. The account then holds your email address and how much of this month’s free allowance is used (numbers only). We use them to sign you in and to count the allowance, which starts again each month. When it is used up, Pro answers again the next month, or at once if you subscribe; the app keeps working without Pro.
 
 - **Web search with Brave, only if you turn it on.** It is off until you turn it on, in the Pro agreement or in Settings › Looking things up. While it is off, nothing is searched while Pro answers, not even with a key of your own: answers use what the AI knows and the health library on your phone. When it is on, Pro looks things up through our server with Brave Search (Brave Software, Inc., USA). Only the search words are sent. The AI proposes the search words (for a medicine you look up, its name as you typed it), and the app checks each search before it is sent: a search with the name of anyone in your profiles, however it is spelt, a date, an age, a reading or another number about a person, an email address, a phone number or a link is not sent. Brave receives the search from our server, so it doesn’t see your IP address, and our server doesn’t keep it. Under its privacy notice, Brave keeps a record of searches for up to 90 days for billing, troubleshooting and preventing abuse, and says it cannot tell which person made a search. We have asked Brave for zero data retention for Pro’s searches; until we have it, this record applies. The legal basis is your consent (Art. 6(1)(a) GDPR), given by turning it on and recorded on your phone; turning web search off withdraws it.
 
@@ -81,9 +83,9 @@ Ayumitra Pro is an optional subscription, described in the [terms](https://ayumi
 
 - **A free month we give you.** If you asked us for Ayumitra Pro, for example by joining a waiting list, we may give your email address a free month. For that we keep the address on our server together with where we got it from (for example “waiting list”). If you never sign in, both are deleted 90 days after the free month ends. Nothing is charged, and the month ends by itself.
 
-- **How long.** The account and its counts of requests are kept until you delete it. Server logs are kept for 14 days; they hold no email address, question or answer. If you delete the account after using the free trial or Pro this month, or while a subscription is still running, we keep a scrambled marker of the email address with its counts of use (numbers only) for 400 days, so the same address finds its subscription again and gets no second free trial and no fresh allowance. The marker is a one-way fingerprint; the address itself is not in it.
+- **How long.** The account and its counts of requests are kept until you delete it. Server logs are kept for 14 days; they hold no email address, question or answer. If you delete the account after using the free trial, the free allowance or Pro this month, or while a subscription is still running, we keep a scrambled marker of the email address with its counts of use (numbers only) for 400 days, so the same address finds its subscription again and gets no second free trial and no fresh allowance. The marker is a one-way fingerprint; the address itself is not in it.
 
-The legal basis is Art. 6(1)(b) GDPR for the account and the service you subscribed to, and your explicit consent (Art. 9(2)(a) GDPR) for the health details in what you send, which the app asks for before Pro answers. What goes outside the EU goes there on your explicit consent to that transfer (Art. 49(1)(a) GDPR), which the app also asks for before Pro answers. The UK, Switzerland, Canada and Japan have an EU adequacy decision; in the other places, the law may not protect your data as EU law does. The marker left after deletion rests on our legitimate interest in preventing misuse of the free trial (Art. 6(1)(f) GDPR).
+The legal basis is Art. 6(1)(b) GDPR for the account and the service you use, free or subscribed, and your explicit consent (Art. 9(2)(a) GDPR) for the health details in what you send, which the app asks for before Pro answers. What goes outside the EU goes there on your explicit consent to that transfer (Art. 49(1)(a) GDPR), which the app also asks for before Pro answers. The UK, Switzerland, Canada and Japan have an EU adequacy decision; in the other places, the law may not protect your data as EU law does. The marker left after deletion rests on our legitimate interest in preventing misuse of the free trial and the free allowance (Art. 6(1)(f) GDPR).
 
 You can delete the Pro account in the app (Settings › Ayumitra Pro › Delete Pro account) or on the [delete page](https://ayumitra.app/delete-account.md). That removes your email address, the plan record and its counts from our server; only the marker described above may stay. It does not cancel a subscription that is running: cancel that in the App Store or Google Play.
 
@@ -131,9 +133,13 @@ Backups are encrypted with a six-word passphrase that only you have. For now, th
 
 When you export or share a file, it goes only where you choose, and the file itself isn’t encrypted. If you send text to ChatGPT, Claude, Gemini, WhatsApp or another app, for example to ask for a second opinion, the app opens that app with the text you reviewed, and that company’s own terms apply. Opening an appointment’s address hands the address to Apple Maps or Google Maps. If you report an answer or send feedback from the app, it opens your own email app with a draft to [appfeedback@ayumitra.app](mailto:appfeedback@ayumitra.app) that you can read and change before you send it; a feedback draft carries only the app’s version and whether it is Android, iPhone or iPad. The app may ask you to rate it. What it counts to choose a calm moment (the days it was opened and how often it worked for you) stays on your phone and is never sent; choosing to rate opens Google Play, or Apple’s own rating sheet on iPhone and iPad, under their terms.
 
+### Voice notes
+
+When you send a voice note, its words are written out on your phone and sent to the assistant as typed words would be: to the model on your phone, or to the cloud model or Ayumitra Pro you chose. The recording itself never leaves your phone. It is kept encrypted with its chat, and in backups you make, and is deleted with the chat, the profile or Delete everything. In an incognito chat it is held in memory only.
+
 ### Permissions
 
-The app asks for each permission only when you use the feature that needs it: the camera and photos to add reports, the microphone for voice input (speech is recognised on the phone), notifications for reminders (on the lock screen they say only that you have a health reminder, unless you turn on “Show what a reminder is about” in Settings › Reminders), health data for imports, and the local network to share a child’s profile with the other parent’s phone. Call buttons open your phone’s own dialler.
+The app asks for each permission only when you use the feature that needs it: the camera and photos to add reports, the microphone for voice notes and voice input (speech is written out on the phone), notifications for reminders (on the lock screen they say only that you have a health reminder, unless you turn on “Show what a reminder is about” in Settings › Reminders), health data for imports, and the local network to share a child’s profile with the other parent’s phone. Call buttons open your phone’s own dialler.
 
 ### No tracking
 
