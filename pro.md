@@ -127,9 +127,9 @@ BackupGPT-6 Luna.
 
 ### The same, after agreeing to Pro’s terms version 3
 
-AnswersKimi K3.1 (Moonshot AI), run by Amazon Web Services on Amazon Bedrock’s global route, so the answer may come from any AWS region worldwide. Our AWS account is set to keep nothing, and Moonshot AI receives nothing.
+AnswersClaude Sonnet 5.5 (Anthropic), thinking before it answers, run by Amazon Web Services on Amazon Bedrock in the EU.
 
-BackupDeepSeek V4.1 Flash, then the route above.
+BackupKimi K3.1 (Moonshot AI) on Amazon Bedrock’s global route, so that answer may come from any AWS region worldwide; then the route above. Neither Anthropic nor Moonshot AI receives anything.
 
 ### Reports and photos
 
