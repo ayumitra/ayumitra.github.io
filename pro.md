@@ -21,7 +21,7 @@ Every profile, on every phone and tablet you sign in to
 
 Included
 
-- One monthly allowance for the whole account, about 650 questions (half in India, where Pro costs less)
+- One monthly allowance for the whole account, about 650 questions (the allowance may vary by country)
 
 - Answers, reports, photos and health memory, all read by the stronger AI
 
@@ -33,7 +33,7 @@ Included
 
 - Cancel any time in the App Store or Google Play. Pro runs until the time you paid for ends.
 
-- One monthly allowance for the whole account, about 650 questions; web searches don’t count. In India, Pro costs less and includes half the monthly allowance. The [terms](https://ayumitra.app/terms.md#pro) say exactly what counts.
+- One monthly allowance for the whole account, about 650 questions; web searches don’t count. The price and the allowance may vary by country. The [terms](https://ayumitra.app/terms.md#pro) say exactly what counts.
 
 - Prices are for Germany and include VAT. The store shows the price for your country.
 
@@ -239,7 +239,7 @@ No. The app is free and every feature works without paying. Its AI can run on th
 
 Is there a limit on questions?
 
-Pro has one monthly allowance for the whole account: 2,000 requests to the AI, about 650 questions. In India, where Pro costs less, it is half: 1,000 requests, about 325 questions. Reading reports and photos, and Think deeper, use more; web searches don’t count. The app shows how much is used. If it runs out, the app answers on the device until it starts fresh the next month. The 7-day free trial has 500 requests (250 in India). The [terms](https://ayumitra.app/terms.md#pro) have the details.
+Pro has one monthly allowance for the whole account: 2,000 requests to the AI, about 650 questions. The allowance may vary by country; the app shows yours. Reading reports and photos, and Think deeper, use more; web searches don’t count. The app shows how much is used. If it runs out, the app answers on the device until it starts fresh the next month. The 7-day free trial has 500 requests (250 in India). The [terms](https://ayumitra.app/terms.md#pro) have the details.
 
 What happens to my questions?
 
@@ -259,7 +259,7 @@ In the App Store or Google Play, at any time. Pro runs until the time you paid f
 
 Why is the price different in my store?
 
-The prices here are for Germany and include VAT. The store shows the price for your country. In India, Pro costs less and includes half the monthly allowance.
+The prices here are for Germany and include VAT. The store shows the price for your country. The price and the monthly allowance may vary by country.
 
 Does Pro make Ayumitra a doctor?
 

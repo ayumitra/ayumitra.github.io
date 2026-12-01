@@ -127,6 +127,26 @@ When a meal is high in saturated fat, sugars or salt and your latest result is a
 
 Say breakfast, lunch and dinner in one message, or send a photo of each. Every meal is kept on its own, at its own time.
 
+## A meal plan that follows your day
+
+Each person can have a meal plan. Type it, photograph one you were given, or let Ayumitra draft one from what you usually eat. You check the draft before it is saved.
+
+### Ticked off as you eat
+
+Log a meal anywhere in the app, by photo, barcode or a message, and the plan ticks it off. Or tick a planned meal to log it.
+
+### Change it by saying so
+
+Ask in chat to swap a food, change a portion or move a meal. Ayumitra shows the change and you keep it or undo it.
+
+### Your allergies kept out
+
+Foods that match an allergy in your records are left out of a draft, and the plan says which. It never adds medicines or supplements.
+
+### Optional, and gentle for children
+
+A plan is there only for the profiles you want one for. A child’s plan shows foods and nutrients, never a calorie count.
+
 ## Ask in your own words, in your own language
 
 The whole app comes in English, हिन्दी, Deutsch, Français, Español and Nederlands: its screens, its reminders and its answers. Ask in any of them and the answer comes back in the same language. You can also speak your question in English.

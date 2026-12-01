@@ -73,7 +73,7 @@ Anyone can try Pro for free after signing in with an email address, with no card
 
 ### Price, free trial and renewal
 
-- The price is the one the store shows in the app before you buy. It depends on your country: in India, Pro costs less and includes half the monthly allowance (see Fair use below).
+- The price is the one the store shows in the app before you buy. It depends on your country, and so may the monthly allowance (see Fair use below).
 
 - On the monthly plan, new subscribers get a 7-day free trial where the store offers it. When the trial ends, the store charges the price shown in the app, unless you cancelled before.
 
@@ -107,7 +107,7 @@ You can delete the Pro account at any time: in the app under Settings › Ayumit
 
 ### Fair use
 
-Pro has a monthly allowance of **2,000 requests** to the AI model, shared by everyone signed in to the account. In India, where Pro costs less, the allowance is half: **1,000 requests** a month. The country is the one the store sold the subscription in. A question usually takes about three requests; reading a report or a photo, or Think deeper, can take more. Very long requests, such as Think deeper on long records, use it up faster, so heavy use can reach the allowance before all its requests are used; on the yearly plan, what very long requests may use builds up month by month, and what a month leaves carries over to the next. Everything Pro does for you draws on it: answers, reading reports and photos, health-memory updates and check-ins. Web searches don’t count. The app shows how much is used. When it is used up, the app answers with the model on your device or your own key until the allowance starts fresh the next month. During the free trial the allowance is **500 requests** (250 in India); the full allowance starts with the paid subscription.
+Pro has a monthly allowance of **2,000 requests** to the AI model, shared by everyone signed in to the account. The allowance may vary by country: where Pro costs less, it may be lower. The country is the one the store sold the subscription in, and the app shows how much of your allowance is used. A question usually takes about three requests; reading a report or a photo, or Think deeper, can take more. Very long requests, such as Think deeper on long records, use it up faster, so heavy use can reach the allowance before all its requests are used; on the yearly plan, what very long requests may use builds up month by month, and what a month leaves carries over to the next. Everything Pro does for you draws on it: answers, reading reports and photos, health-memory updates and check-ins. Web searches don’t count. The app shows how much is used. When it is used up, the app answers with the model on your device or your own key until the allowance starts fresh the next month. During the free trial the allowance is **500 requests** (250 in India); the full allowance starts with the paid subscription.
 
 Pro is made for the health questions of the people in your profiles, so:
 

@@ -79,7 +79,7 @@ Ayumitra Pro is optional: you can try it for free each month after signing in wi
 
 - **Where the server runs.** At Amazon Web Services in Frankfurt, Germany (Amazon Web Services EMEA SARL, Luxembourg).
 
-- **Paying.** Apple or Google sells the subscription and takes the payment, under their own privacy policies. The store tells us which plan you have, whether it is running, when it renews or ends, and the country it sold it in, which sets the allowance (half in India, where Pro costs less). We don’t receive your payment details.
+- **Paying.** Apple or Google sells the subscription and takes the payment, under their own privacy policies. The store tells us which plan you have, whether it is running, when it renews or ends, and the country it sold it in, which sets the price and the allowance (they may vary by country). We don’t receive your payment details.
 
 - **A free month we give you.** If you asked us for Ayumitra Pro, for example by joining a waiting list, we may give your email address a free month. For that we keep the address on our server together with where we got it from (for example “waiting list”). If you never sign in, both are deleted 90 days after the free month ends. Nothing is charged, and the month ends by itself.
 
