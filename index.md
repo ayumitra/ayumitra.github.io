@@ -257,7 +257,7 @@ From 15 December 2026
 
 ### Ayumitra Pro
 
-An optional subscription. A stronger AI answers with far more of your records in view than an AI on a phone can hold, on any device, with nothing to set up. We keep improving it. Questions aren’t kept afterwards or used to train AI. [What Pro is and what it costs](https://ayumitra.app/pro.md)
+An optional subscription. A stronger AI answers with far more of your records in view than an AI on a phone can hold, on any device, with nothing to set up. It helps most with meal plans, long reports and hard questions, and we keep improving it. Questions aren’t kept afterwards or used to train AI. [What Pro is and what it costs](https://ayumitra.app/pro.md)
 
 Then
 

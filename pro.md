@@ -43,7 +43,7 @@ The app works the same for everyone. Pro changes who answers, and how much of yo
 
 ### Sees far more of your records at once
 
-An AI small enough to run on a phone can hold one question, a few lines from your records and the last few messages. Pro’s AI takes in about sixteen times as much: whole reports, a long run of readings and twice as much of the conversation.
+An AI small enough to run on a phone can hold one question, a few lines from your records and the last few messages. Pro’s AI takes in about sixteen times as much: whole reports, a long run of readings and twice as much of the conversation. That helps most with meal plans, long reports and hard questions.
 
 ### Thinks harder on hard questions
 
