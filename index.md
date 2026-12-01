@@ -43,9 +43,9 @@ While Ayumitra is open, it looks for new readings by itself. On Android it can a
 
 Each reading says which app recorded it, and one app’s same reading is kept once. A night two apps both recorded shows under each, and counts once.
 
-### Into the right person
+### Into your own profile
 
-Readings go into the profile you choose and are read on the phone only. Nothing is written back. Picked the wrong person? Undo takes the import back.
+Readings go into your own profile, the one marked Me, and are read on the phone only. Nothing is written back. Changed your mind? Undo takes the import back.
 
 ## One record for each person in the family
 
@@ -223,7 +223,7 @@ On a phone that can run it, the AI that reads reports and answers questions runs
 
 ### Health apps, read only
 
-Health Connect and Apple Health are read on the phone, into the profile you choose. Nothing is written back to them.
+Health Connect and Apple Health are read on the phone, into your own profile (the one marked Me). Nothing is written back to them.
 
 ### Cloud only if you choose
 

@@ -55,7 +55,7 @@ No. Your records are in the encrypted vault on your device, and we have no copy 
 
 ## What happens with Health Connect or Apple Health?
 
-Only when you tap Import and allow it, the app reads your readings into the profile you choose. It’s read only: nothing is written back. What it reads stays in the encrypted vault, and goes to a cloud model only if you have turned cloud AI on.
+Only when you tap Import and allow it, the app reads your readings into your own profile (the one marked Me). It’s read only: nothing is written back. What it reads stays in the encrypted vault, and goes to a cloud model only if you have turned cloud AI on.
 
 ## Is Ayumitra a medical device?
 

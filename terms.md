@@ -101,7 +101,7 @@ You can cancel at any time. After you cancel, Pro keeps working until the time y
 
 ### Your Pro account
 
-You sign in with your email address and a 6-digit code we send to it. The Pro account holds your email address, the plan and its state (with the country the store sold it in), and how much of the month’s allowance is used. It holds no health records and nothing about the people in your profiles. What you send to the assistant is not kept after the answer. The [privacy policy](https://ayumitra.app/privacy.md#pro) has the details.
+You sign in with your email address and a 6-digit code we send to it. The Pro account holds your email address, the plan and its state (with the country the store sold it in and the store’s reference for the purchase), and how much of the month’s allowance is used. It holds no health records and nothing about the people in your profiles. What you send to the assistant is not kept after the answer. The [privacy policy](https://ayumitra.app/privacy.md#pro) has the details.
 
 You can delete the Pro account at any time: in the app under Settings › Ayumitra Pro › Delete Pro account, or on the [delete page](https://ayumitra.app/delete-account.md). **Deleting the account does not cancel a running subscription**; cancel it in the store, as above.
 
@@ -111,7 +111,7 @@ Pro has a monthly allowance of **2,000 requests** to the AI model, shared by eve
 
 Pro is made for the health questions of the people in your profiles, so:
 
-- an account can make up to 120 requests an hour and 600 a day, and 50 web searches a day and 150 a month (fewer during the free trial);
+- an account can make up to 120 requests an hour and 600 a day, and 50 web searches a day and 150 a month (fewer during the free trial and on the free allowance);
 
 - it answers health topics only;
 
@@ -251,7 +251,7 @@ Sie können jederzeit kündigen. Nach der Kündigung läuft Pro weiter, bis die 
 
 ### Ihr Pro-Konto
 
-Sie melden sich mit Ihrer E-Mail-Adresse und einem 6-stelligen Code an, den wir dorthin senden. Das Pro-Konto enthält Ihre E-Mail-Adresse, den Tarif und seinen Stand (mit dem Land, in dem der Store ihn verkauft hat) und wie viel vom monatlichen Kontingent verbraucht ist. Es enthält keine Gesundheitsunterlagen und nichts über die Personen in Ihren Profilen. Was Sie an den Assistenten senden, wird nach der Antwort nicht aufbewahrt. Näheres steht in der [Datenschutzerklärung](https://ayumitra.app/privacy.md#pro).
+Sie melden sich mit Ihrer E-Mail-Adresse und einem 6-stelligen Code an, den wir dorthin senden. Das Pro-Konto enthält Ihre E-Mail-Adresse, den Tarif und seinen Stand (mit dem Land, in dem der Store ihn verkauft hat, und der Kennung des Stores für den Kauf) und wie viel vom monatlichen Kontingent verbraucht ist. Es enthält keine Gesundheitsunterlagen und nichts über die Personen in Ihren Profilen. Was Sie an den Assistenten senden, wird nach der Antwort nicht aufbewahrt. Näheres steht in der [Datenschutzerklärung](https://ayumitra.app/privacy.md#pro).
 
 Sie können das Pro-Konto jederzeit löschen: in der App unter Einstellungen › Ayumitra Pro › Pro-Konto löschen oder auf der [Seite zum Löschen](https://ayumitra.app/delete-account.md) (auf Englisch). **Das Löschen des Kontos kündigt ein laufendes Abonnement nicht**; kündigen Sie es im Store, wie oben beschrieben.
 
@@ -261,7 +261,7 @@ Pro hat ein monatliches Kontingent von **2.000 Anfragen** an das KI-Modell; dies
 
 Pro ist für die Gesundheitsfragen der Personen in Ihren Profilen gedacht. Deshalb gilt:
 
-- Ein Konto kann bis zu 120 Anfragen pro Stunde und 600 pro Tag stellen und 50 Websuchen pro Tag und 150 im Monat (in der Probezeit weniger).
+- Ein Konto kann bis zu 120 Anfragen pro Stunde und 600 pro Tag stellen und 50 Websuchen pro Tag und 150 im Monat (in der Probezeit und mit dem kostenlosen Kontingent weniger).
 
 - Pro antwortet nur zu Gesundheitsthemen.
 
