@@ -239,7 +239,7 @@ No. The app is free and every feature works without paying. Its AI can run on th
 
 Is there a limit on questions?
 
-Pro has one monthly allowance for the whole account: 2,000 requests to the AI, about 650 questions. The allowance may vary by country; the app shows yours. Reading reports and photos, and Think deeper, use more; web searches don’t count. The app shows how much is used. If it runs out, the app answers on the device until it starts fresh the next month. The 7-day free trial has 500 requests (250 in India). The [terms](https://ayumitra.app/terms.md#pro) have the details.
+Pro has one monthly allowance for the whole account: 2,000 requests to the AI, about 650 questions. The allowance may vary by country; the app shows yours. Reading reports and photos, and Think deeper, use more; web searches don’t count. The app shows how much is used. If it runs out, the app answers on the device until it starts fresh the next month. The 7-day free trial has 500 requests (it may vary by country). The [terms](https://ayumitra.app/terms.md#pro) have the details.
 
 What happens to my questions?
 
