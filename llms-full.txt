@@ -5,7 +5,7 @@
 Key facts, as of the pages linked below:
 
 - **Price:** the app is free, and every feature works without paying. No account and no ads. No feature will ever be paywalled.
-- **Ayumitra Pro (optional, from 15 December 2026):** a stronger AI answers, with nothing to set up and no key. €3.99 a month or €29.99 a year (prices for Germany, including VAT; the store shows the local price), with 7 days free for new subscribers. It's bought only inside the app, through Google Play or the App Store. There is one monthly allowance per account, about 650 questions, and web searches don't count. Zero data retention: after the answer, no server keeps what was sent. How Pro answers, step by step and model by model: https://ayumitra.app/pro.html#how
+- **Ayumitra Pro (optional, from 15 December 2026):** a stronger AI answers, with nothing to set up and no key. €4.99 a month or €49.99 a year (prices for Germany, including VAT; the store shows the local price). New subscribers get 7 days free on the monthly plan, or the first year at 30% off (€34.99) on the yearly plan. It's bought only inside the app, through Google Play or the App Store. There is one monthly allowance per account, about 650 questions, and web searches don't count. In India, Pro costs less and includes half the monthly allowance. Zero data retention: after the answer, no server keeps what was sent. How Pro answers, step by step and model by model: https://ayumitra.app/pro.html#how
 - **Download:** Android, on Google Play: https://play.google.com/store/apps/details?id=app.ayumitra.ayumitra. iPhone and iPad: coming soon to the App Store. Available in the EU, India and the USA.
 - **Devices:** the app installs on Android 9 or later, on phones with at least 3 GB of memory (not Android Go phones). The AI on the device needs an Android phone with 8 GB of memory, or an iPhone or iPad with 6 GB, and about 6 GB free. The model, about 2.6 GB, downloads once over Wi-Fi (or mobile data if chosen). On other devices everything else works, and answers can come from a cloud model with the person's own key.
 - **Languages:** English, Hindi, German, French, Spanish and Dutch: screens, reminders and answers.
@@ -321,7 +321,7 @@ From 15 December 2026
 
 ### Ayumitra Pro
 
-An optional subscription, for anyone whose device can’t run the AI or who’d rather not manage keys. A stronger AI answers, and questions aren’t kept afterwards or used to train AI. [What Pro is and what it costs](https://ayumitra.app/pro.md)
+An optional subscription. A stronger AI answers with far more of your records in view than an AI on a phone can hold, on any device, with nothing to set up. We keep improving it. Questions aren’t kept afterwards or used to train AI. [What Pro is and what it costs](https://ayumitra.app/pro.md)
 
 Then
 
@@ -359,9 +359,9 @@ Everything on this page. The AI runs on your phone, or on a cloud model with you
 
 Optional
 
-A stronger AI answers, with nothing to set up and no key. Zero data retention: after the answer, no server keeps what you send. Bought only inside the app, with 7 days free for new subscribers.
+A stronger AI answers, with nothing to set up and no key. Zero data retention: after the answer, no server keeps what you send. Bought only inside the app. New subscribers get 7 days free on the monthly plan, or the first year at 30% off on the yearly plan.
 
-- **Pro every profile, any device** €3.99 a month, or €29.99 a year
+- **Pro every profile, any device** €4.99 a month, or €49.99 a year
 
 [What Pro is and what it costs](https://ayumitra.app/pro.md)
 
@@ -396,19 +396,19 @@ An optional subscription. A stronger AI answers your questions, with nothing to 
 
 ## Plans and prices
 
-From 15 December 2026 7 days free for new subscribers
+From 15 December 2026 New subscribers: 7 days free, or the first year 30% off
 
 ### Pro
 
 Every profile, on every phone and tablet you sign in to
 
-- A year **€29.99**
+- A year **€49.99**
 
-- A month **€3.99**
+- A month **€4.99**
 
 Included
 
-- One monthly allowance for the whole account, about 650 questions
+- One monthly allowance for the whole account, about 650 questions (half in India, where Pro costs less)
 
 - Answers, reports, photos and health memory, all read by the stronger AI
 
@@ -416,29 +416,45 @@ Included
 
 - Your partner can sign in too, and shares the allowance
 
-- After the 7 free days, the plan renews until you cancel it.
+- New subscribers get the monthly plan’s first 7 days free, or the yearly plan’s first year at 30% off (€34.99). Then the plan renews at its price until you cancel it.
 
 - Cancel any time in the App Store or Google Play. Pro runs until the time you paid for ends.
 
-- One monthly allowance for the whole account, about 650 questions; web searches don’t count. The [terms](https://ayumitra.app/terms.md#pro) say exactly what counts.
+- One monthly allowance for the whole account, about 650 questions; web searches don’t count. In India, Pro costs less and includes half the monthly allowance. The [terms](https://ayumitra.app/terms.md#pro) say exactly what counts.
 
 - Prices are for Germany and include VAT. The store shows the price for your country.
 
 ## What Pro adds
 
-Pro changes who answers. Everything else in the app works the same.
+The app works the same for everyone. Pro changes who answers, and how much of your records the answer can rest on.
 
-### A stronger AI answers
+### Sees far more of your records at once
 
-With Pro, a stronger AI answers your questions.
+An AI small enough to run on a phone can hold one question, a few lines from your records and the last few messages. Pro’s AI takes in about sixteen times as much: whole reports, a long run of readings and twice as much of the conversation.
+
+### Thinks harder on hard questions
+
+Easy questions are answered straight away. Harder ones go to a stronger model that reasons before it answers, which the AI on a phone can do only in a small way.
+
+### Fuller answers, not cut short
+
+On a phone, a long answer can run out of room. Pro has the room to finish it.
+
+### Works on any device
+
+The AI on the device needs a recent phone or tablet with a lot of memory. Pro answers on every device the app runs on.
+
+### Looks things up on the web
+
+Looking things up on the web is part of Pro, free and not counted.
+
+### Keeps getting better
+
+We keep testing Pro’s models and the app’s checks on health questions, and change them when something answers more accurately. The models in use are [listed below]. You get each improvement without doing anything.
 
 ### Nothing to set up
 
 No key to get and nothing to manage. You subscribe in the app and ask.
-
-### Looks things up on the web
-
-Looking things up on the web is part of Pro.
 
 ### Still answers without Pro
 
@@ -558,7 +574,7 @@ With ProNothing.
 
 FreeFree.
 
-With Pro€3.99 a month, or €29.99 a year.
+With Pro€4.99 a month, or €49.99 a year.
 
 ## Why Pro costs money
 
@@ -570,7 +586,7 @@ The AI that answers, the web searches it makes and the servers in between all co
 
 ### What you get for it
 
-Your monthly allowance, with web searches on top, is worth about twice what we receive from a monthly subscription, after the store’s fee and taxes. On the yearly plan, about three times.
+Your monthly allowance, with web searches on top, is worth about twice what we receive from a subscription at the prices above, monthly or yearly, after the store’s fee and taxes. In the yearly plan’s first year at 30% off, about three times.
 
 ### How it adds up
 
@@ -590,7 +606,7 @@ Ayumitra is free, for Android, iPhone and iPad.
 
 ### Subscribe in the app
 
-Pick monthly or yearly. The App Store or Google Play takes the payment, and new subscribers get 7 days free first.
+Pick monthly or yearly. The App Store or Google Play takes the payment. New subscribers get 7 days free on the monthly plan, or the first year at 30% off on the yearly plan.
 
 ### Add your email
 
@@ -610,7 +626,7 @@ No. The app is free and every feature works without paying. Its AI can run on th
 
 Is there a limit on questions?
 
-Pro has one monthly allowance for the whole account: 2,000 requests to the AI, about 650 questions. Reading reports and photos, and Think deeper, use more; web searches don’t count. The app shows how much is used. If it runs out, the app answers on the device until it starts fresh the next month. The 7-day free trial has 500 requests. The [terms](https://ayumitra.app/terms.md#pro) have the details.
+Pro has one monthly allowance for the whole account: 2,000 requests to the AI, about 650 questions. In India, where Pro costs less, it is half: 1,000 requests, about 325 questions. Reading reports and photos, and Think deeper, use more; web searches don’t count. The app shows how much is used. If it runs out, the app answers on the device until it starts fresh the next month. The 7-day free trial has 500 requests (250 in India). The [terms](https://ayumitra.app/terms.md#pro) have the details.
 
 What happens to my questions?
 
@@ -630,7 +646,7 @@ In the App Store or Google Play, at any time. Pro runs until the time you paid f
 
 Why is the price different in my store?
 
-The prices here are for Germany and include VAT. The store shows the price for your country.
+The prices here are for Germany and include VAT. The store shows the price for your country. In India, Pro costs less and includes half the monthly allowance.
 
 Does Pro make Ayumitra a doctor?
 
@@ -837,7 +853,7 @@ URL: https://ayumitra.app/privacy.html
 
 Ayumitra keeps your family’s health records on your phone, encrypted. They are never sent to us, unless you email us something yourself or use Ayumitra Pro, the optional service you can try for free or subscribe to. This page explains what that means for the app and for this website.
 
-Last updated: 30 November 2026
+Last updated: 1 December 2026
 
 ## Who is responsible
 
@@ -909,7 +925,7 @@ Ayumitra Pro is optional: you can try it for free each month after signing in wi
 
 - **Where the server runs.** At Amazon Web Services in Frankfurt, Germany (Amazon Web Services EMEA SARL, Luxembourg).
 
-- **Paying.** Apple or Google sells the subscription and takes the payment, under their own privacy policies. The store tells us which plan you have, whether it is running, and when it renews or ends. We don’t receive your payment details.
+- **Paying.** Apple or Google sells the subscription and takes the payment, under their own privacy policies. The store tells us which plan you have, whether it is running, when it renews or ends, and the country it sold it in, which sets the allowance (half in India, where Pro costs less). We don’t receive your payment details.
 
 - **A free month we give you.** If you asked us for Ayumitra Pro, for example by joining a waiting list, we may give your email address a free month. For that we keep the address on our server together with where we got it from (for example “waiting list”). If you never sign in, both are deleted 90 days after the free month ends. Nothing is charged, and the month ends by itself.
 
@@ -1029,7 +1045,7 @@ URL: https://ayumitra.app/terms.html
 
 These terms cover the Ayumitra app and Ayumitra Pro, the optional service you can try for free or subscribe to. [Nutzungsbedingungen auf Deutsch]
 
-Last updated: 30 November 2026
+Last updated: 1 December 2026
 
 ## Who we are
 
@@ -1095,9 +1111,11 @@ Anyone can try Pro for free after signing in with an email address, with no card
 
 ### Price, free trial and renewal
 
-- The price is the one the store shows in the app before you buy.
+- The price is the one the store shows in the app before you buy. It depends on your country: in India, Pro costs less and includes half the monthly allowance (see Fair use below).
 
-- New subscribers get a 7-day free trial where the store offers it. When the trial ends, the store charges the price shown in the app, unless you cancelled before.
+- On the monthly plan, new subscribers get a 7-day free trial where the store offers it. When the trial ends, the store charges the price shown in the app, unless you cancelled before.
+
+- On the yearly plan, new subscribers pay less for the first year where the store offers it (at present 30% off, or half price on an Android device without enough memory for the AI on the device). From the second year, the store charges the yearly price shown in the app.
 
 - The plan renews by itself, each month or each year, until you cancel.
 
@@ -1121,13 +1139,13 @@ You can cancel at any time. After you cancel, Pro keeps working until the time y
 
 ### Your Pro account
 
-You sign in with your email address and a 6-digit code we send to it. The Pro account holds your email address, the plan and its state, and how much of the month’s allowance is used. It holds no health records and nothing about the people in your profiles. What you send to the assistant is not kept after the answer. The [privacy policy](https://ayumitra.app/privacy.md#pro) has the details.
+You sign in with your email address and a 6-digit code we send to it. The Pro account holds your email address, the plan and its state (with the country the store sold it in), and how much of the month’s allowance is used. It holds no health records and nothing about the people in your profiles. What you send to the assistant is not kept after the answer. The [privacy policy](https://ayumitra.app/privacy.md#pro) has the details.
 
 You can delete the Pro account at any time: in the app under Settings › Ayumitra Pro › Delete Pro account, or on the [delete page](https://ayumitra.app/delete-account.md). **Deleting the account does not cancel a running subscription**; cancel it in the store, as above.
 
 ### Fair use
 
-Pro has a monthly allowance of **2,000 requests** to the AI model, shared by everyone signed in to the account. A question usually takes about three; reading a report or a photo, or Think deeper, can take more. Very long requests, such as Think deeper on long records, use it up faster, so heavy use can reach the allowance before 2,000 requests; on the yearly plan, what very long requests may use builds up month by month, and what a month leaves carries over to the next. Everything Pro does for you draws on it: answers, reading reports and photos, health-memory updates and check-ins. Web searches don’t count. The app shows how much is used. When it is used up, the app answers with the model on your device or your own key until the allowance starts fresh the next month. During the free trial the allowance is **500 requests**; the full allowance starts with the paid subscription.
+Pro has a monthly allowance of **2,000 requests** to the AI model, shared by everyone signed in to the account. In India, where Pro costs less, the allowance is half: **1,000 requests** a month. The country is the one the store sold the subscription in. A question usually takes about three requests; reading a report or a photo, or Think deeper, can take more. Very long requests, such as Think deeper on long records, use it up faster, so heavy use can reach the allowance before all its requests are used; on the yearly plan, what very long requests may use builds up month by month, and what a month leaves carries over to the next. Everything Pro does for you draws on it: answers, reading reports and photos, health-memory updates and check-ins. Web searches don’t count. The app shows how much is used. When it is used up, the app answers with the model on your device or your own key until the allowance starts fresh the next month. During the free trial the allowance is **500 requests** (250 in India); the full allowance starts with the paid subscription.
 
 Pro is made for the health questions of the people in your profiles, so:
 
@@ -1177,7 +1195,7 @@ Write to [support@ayumitra.app](mailto:support@ayumitra.app). Please leave out h
 
 ## Nutzungsbedingungen (Deutsch)
 
-Diese Bedingungen gelten für die App Ayumitra und für Ayumitra Pro, den freiwilligen Dienst, den Sie kostenlos ausprobieren oder abonnieren können. Stand: 30. November 2026.
+Diese Bedingungen gelten für die App Ayumitra und für Ayumitra Pro, den freiwilligen Dienst, den Sie kostenlos ausprobieren oder abonnieren können. Stand: 1. Dezember 2026.
 
 ### Wer wir sind
 
@@ -1243,9 +1261,11 @@ Jede Person kann Pro kostenlos ausprobieren, nach der Anmeldung mit einer E-Mail
 
 ### Preis, Probezeit und Verlängerung
 
-- Es gilt der Preis, den der Store Ihnen vor dem Kauf in der App anzeigt.
+- Es gilt der Preis, den der Store Ihnen vor dem Kauf in der App anzeigt. Er hängt von Ihrem Land ab: In Indien kostet Pro weniger und enthält das halbe monatliche Kontingent (siehe „Faire Nutzung“ unten).
 
-- Wer neu abonniert, erhält 7 Tage kostenlos, sofern der Store das anbietet. Danach berechnet der Store den in der App angezeigten Preis, wenn Sie nicht vorher gekündigt haben.
+- Im Monatstarif erhält, wer neu abonniert, eine kostenlose Probezeit von 7 Tagen, sofern der Store das anbietet. Nach der Probezeit berechnet der Store den in der App angezeigten Preis, sofern Sie nicht vorher gekündigt haben.
+
+- Im Jahrestarif zahlt, wer neu abonniert, im ersten Jahr weniger, sofern der Store das anbietet (derzeit 30 % weniger; auf einem Android-Gerät mit zu wenig Arbeitsspeicher für die KI auf dem Gerät den halben Preis). Ab dem zweiten Jahr berechnet der Store den in der App angezeigten Jahrespreis.
 
 - Der Tarif verlängert sich von selbst, jeden Monat oder jedes Jahr, bis Sie kündigen.
 
@@ -1269,17 +1289,17 @@ Sie können jederzeit kündigen. Nach der Kündigung läuft Pro weiter, bis die 
 
 ### Ihr Pro-Konto
 
-Sie melden sich mit Ihrer E-Mail-Adresse und einem 6-stelligen Code an, den wir dorthin senden. Das Pro-Konto enthält Ihre E-Mail-Adresse, den Tarif und seinen Stand und wie viel vom monatlichen Kontingent verbraucht ist. Es enthält keine Gesundheitsunterlagen und nichts über die Personen in Ihren Profilen. Was Sie an den Assistenten senden, wird nach der Antwort nicht aufbewahrt. Näheres steht in der [Datenschutzerklärung](https://ayumitra.app/privacy.md#pro).
+Sie melden sich mit Ihrer E-Mail-Adresse und einem 6-stelligen Code an, den wir dorthin senden. Das Pro-Konto enthält Ihre E-Mail-Adresse, den Tarif und seinen Stand (mit dem Land, in dem der Store ihn verkauft hat) und wie viel vom monatlichen Kontingent verbraucht ist. Es enthält keine Gesundheitsunterlagen und nichts über die Personen in Ihren Profilen. Was Sie an den Assistenten senden, wird nach der Antwort nicht aufbewahrt. Näheres steht in der [Datenschutzerklärung](https://ayumitra.app/privacy.md#pro).
 
 Sie können das Pro-Konto jederzeit löschen: in der App unter Einstellungen › Ayumitra Pro › Pro-Konto löschen oder auf der [Seite zum Löschen](https://ayumitra.app/delete-account.md) (auf Englisch). **Das Löschen des Kontos kündigt ein laufendes Abonnement nicht**; kündigen Sie es im Store, wie oben beschrieben.
 
 ### Faire Nutzung
 
-Pro hat ein monatliches Kontingent von **3.000 Anfragen** an das KI-Modell, das sich alle im Konto Angemeldeten teilen. Eine Frage braucht meist etwa drei; das Lesen eines Befunds oder Fotos oder „Gründlicher nachdenken“ kann mehr brauchen. Alles, was Pro für Sie tut, zählt dazu: Antworten, das Lesen von Befunden und Fotos, das Aktualisieren des Gesundheitsgedächtnisses und Check-ins. Websuchen zählen nicht. Die App zeigt, wie viel verbraucht ist. Ist es aufgebraucht, antwortet die App mit dem Modell auf Ihrem Gerät oder über Ihren eigenen Schlüssel, bis das Kontingent im nächsten Monat neu beginnt. In der kostenlosen Probezeit beträgt das Kontingent **500 Anfragen**; das volle Kontingent beginnt mit dem bezahlten Abonnement.
+Pro hat ein monatliches Kontingent von **2.000 Anfragen** an das KI-Modell; dieses Kontingent teilen sich alle, die im Konto angemeldet sind. In Indien, wo Pro weniger kostet, ist das Kontingent halb so groß: **1.000 Anfragen** im Monat. Es zählt das Land, in dem der Store das Abonnement verkauft hat. Eine Frage braucht meist etwa drei Anfragen; das Lesen eines Befunds oder Fotos oder „Gründlicher nachdenken“ kann mehr brauchen. Sehr lange Anfragen, etwa „Gründlicher nachdenken“ bei umfangreichen Unterlagen, verbrauchen das Kontingent schneller, sodass es bei starker Nutzung aufgebraucht sein kann, bevor alle Anfragen gestellt sind; im Jahrestarif baut sich Monat für Monat auf, was sehr lange Anfragen verbrauchen dürfen, und was ein Monat übrig lässt, geht in den nächsten über. Alles, was Pro für Sie tut, zählt dazu: Antworten, das Lesen von Befunden und Fotos, das Aktualisieren des Gesundheitsgedächtnisses und Check-ins. Websuchen zählen nicht. Die App zeigt, wie viel verbraucht ist. Ist es aufgebraucht, antwortet die App mit dem Modell auf Ihrem Gerät oder über Ihren eigenen Schlüssel, bis das Kontingent im nächsten Monat neu beginnt. In der kostenlosen Probezeit beträgt das Kontingent **500 Anfragen** (in Indien 250); das volle Kontingent beginnt mit dem bezahlten Abonnement.
 
 Pro ist für die Gesundheitsfragen der Personen in Ihren Profilen gedacht. Deshalb gilt:
 
-- Ein Konto kann bis zu 120 Anfragen pro Stunde und 600 pro Tag stellen und 300 Websuchen pro Tag (in der Probezeit weniger).
+- Ein Konto kann bis zu 120 Anfragen pro Stunde und 600 pro Tag stellen und 50 Websuchen pro Tag und 150 im Monat (in der Probezeit weniger).
 
 - Pro antwortet nur zu Gesundheitsthemen.
 

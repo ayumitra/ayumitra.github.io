@@ -257,7 +257,7 @@ From 15 December 2026
 
 ### Ayumitra Pro
 
-An optional subscription, for anyone whose device can’t run the AI or who’d rather not manage keys. A stronger AI answers, and questions aren’t kept afterwards or used to train AI. [What Pro is and what it costs](https://ayumitra.app/pro.md)
+An optional subscription. A stronger AI answers with far more of your records in view than an AI on a phone can hold, on any device, with nothing to set up. We keep improving it. Questions aren’t kept afterwards or used to train AI. [What Pro is and what it costs](https://ayumitra.app/pro.md)
 
 Then
 
@@ -295,9 +295,9 @@ Everything on this page. The AI runs on your phone, or on a cloud model with you
 
 Optional
 
-A stronger AI answers, with nothing to set up and no key. Zero data retention: after the answer, no server keeps what you send. Bought only inside the app, with 7 days free for new subscribers.
+A stronger AI answers, with nothing to set up and no key. Zero data retention: after the answer, no server keeps what you send. Bought only inside the app. New subscribers get 7 days free on the monthly plan, or the first year at 30% off on the yearly plan.
 
-- **Pro every profile, any device** €3.99 a month, or €29.99 a year
+- **Pro every profile, any device** €4.99 a month, or €49.99 a year
 
 [What Pro is and what it costs](https://ayumitra.app/pro.md)
 

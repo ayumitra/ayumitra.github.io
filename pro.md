@@ -9,19 +9,19 @@ An optional subscription. A stronger AI answers your questions, with nothing to 
 
 ## Plans and prices
 
-From 15 December 2026 7 days free for new subscribers
+From 15 December 2026 New subscribers: 7 days free, or the first year 30% off
 
 ### Pro
 
 Every profile, on every phone and tablet you sign in to
 
-- A year **€29.99**
+- A year **€49.99**
 
-- A month **€3.99**
+- A month **€4.99**
 
 Included
 
-- One monthly allowance for the whole account, about 650 questions
+- One monthly allowance for the whole account, about 650 questions (half in India, where Pro costs less)
 
 - Answers, reports, photos and health memory, all read by the stronger AI
 
@@ -29,29 +29,45 @@ Included
 
 - Your partner can sign in too, and shares the allowance
 
-- After the 7 free days, the plan renews until you cancel it.
+- New subscribers get the monthly plan’s first 7 days free, or the yearly plan’s first year at 30% off (€34.99). Then the plan renews at its price until you cancel it.
 
 - Cancel any time in the App Store or Google Play. Pro runs until the time you paid for ends.
 
-- One monthly allowance for the whole account, about 650 questions; web searches don’t count. The [terms](https://ayumitra.app/terms.md#pro) say exactly what counts.
+- One monthly allowance for the whole account, about 650 questions; web searches don’t count. In India, Pro costs less and includes half the monthly allowance. The [terms](https://ayumitra.app/terms.md#pro) say exactly what counts.
 
 - Prices are for Germany and include VAT. The store shows the price for your country.
 
 ## What Pro adds
 
-Pro changes who answers. Everything else in the app works the same.
+The app works the same for everyone. Pro changes who answers, and how much of your records the answer can rest on.
 
-### A stronger AI answers
+### Sees far more of your records at once
 
-With Pro, a stronger AI answers your questions.
+An AI small enough to run on a phone can hold one question, a few lines from your records and the last few messages. Pro’s AI takes in about sixteen times as much: whole reports, a long run of readings and twice as much of the conversation.
+
+### Thinks harder on hard questions
+
+Easy questions are answered straight away. Harder ones go to a stronger model that reasons before it answers, which the AI on a phone can do only in a small way.
+
+### Fuller answers, not cut short
+
+On a phone, a long answer can run out of room. Pro has the room to finish it.
+
+### Works on any device
+
+The AI on the device needs a recent phone or tablet with a lot of memory. Pro answers on every device the app runs on.
+
+### Looks things up on the web
+
+Looking things up on the web is part of Pro, free and not counted.
+
+### Keeps getting better
+
+We keep testing Pro’s models and the app’s checks on health questions, and change them when something answers more accurately. The models in use are [listed below]. You get each improvement without doing anything.
 
 ### Nothing to set up
 
 No key to get and nothing to manage. You subscribe in the app and ask.
-
-### Looks things up on the web
-
-Looking things up on the web is part of Pro.
 
 ### Still answers without Pro
 
@@ -171,7 +187,7 @@ With ProNothing.
 
 FreeFree.
 
-With Pro€3.99 a month, or €29.99 a year.
+With Pro€4.99 a month, or €49.99 a year.
 
 ## Why Pro costs money
 
@@ -183,7 +199,7 @@ The AI that answers, the web searches it makes and the servers in between all co
 
 ### What you get for it
 
-Your monthly allowance, with web searches on top, is worth about twice what we receive from a monthly subscription, after the store’s fee and taxes. On the yearly plan, about three times.
+Your monthly allowance, with web searches on top, is worth about twice what we receive from a subscription at the prices above, monthly or yearly, after the store’s fee and taxes. In the yearly plan’s first year at 30% off, about three times.
 
 ### How it adds up
 
@@ -203,7 +219,7 @@ Ayumitra is free, for Android, iPhone and iPad.
 
 ### Subscribe in the app
 
-Pick monthly or yearly. The App Store or Google Play takes the payment, and new subscribers get 7 days free first.
+Pick monthly or yearly. The App Store or Google Play takes the payment. New subscribers get 7 days free on the monthly plan, or the first year at 30% off on the yearly plan.
 
 ### Add your email
 
@@ -223,7 +239,7 @@ No. The app is free and every feature works without paying. Its AI can run on th
 
 Is there a limit on questions?
 
-Pro has one monthly allowance for the whole account: 2,000 requests to the AI, about 650 questions. Reading reports and photos, and Think deeper, use more; web searches don’t count. The app shows how much is used. If it runs out, the app answers on the device until it starts fresh the next month. The 7-day free trial has 500 requests. The [terms](https://ayumitra.app/terms.md#pro) have the details.
+Pro has one monthly allowance for the whole account: 2,000 requests to the AI, about 650 questions. In India, where Pro costs less, it is half: 1,000 requests, about 325 questions. Reading reports and photos, and Think deeper, use more; web searches don’t count. The app shows how much is used. If it runs out, the app answers on the device until it starts fresh the next month. The 7-day free trial has 500 requests (250 in India). The [terms](https://ayumitra.app/terms.md#pro) have the details.
 
 What happens to my questions?
 
@@ -243,7 +259,7 @@ In the App Store or Google Play, at any time. Pro runs until the time you paid f
 
 Why is the price different in my store?
 
-The prices here are for Germany and include VAT. The store shows the price for your country.
+The prices here are for Germany and include VAT. The store shows the price for your country. In India, Pro costs less and includes half the monthly allowance.
 
 Does Pro make Ayumitra a doctor?
 
