@@ -1,0 +1,103 @@
+<!doctype html>
+<!-- Built from src/blog/index.html by build.py: edit that file, not this one. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog — Ayumitra</title>
+<meta name="description" content="Engineering notes, open clinical AI releases, and honest benchmarks from building Ayumitra’s on-device health models.">
+<meta name="theme-color" content="#FAF7F2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171918" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://blogs.ayumitra.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ayumitra">
+<meta property="og:title" content="Blog — Ayumitra">
+<meta property="og:description" content="Engineering notes, open clinical AI releases, and honest benchmarks from building Ayumitra’s on-device health models.">
+<meta property="og:url" content="https://blogs.ayumitra.app/">
+<meta property="og:image" content="https://ayumitra.app/blog/images/hero-sanjeevani.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@ayumitraai">
+<meta name="twitter:title" content="Blog — Ayumitra">
+<meta name="twitter:description" content="Engineering notes, open clinical AI releases, and honest benchmarks from building Ayumitra’s on-device health models.">
+<meta name="twitter:image" content="https://ayumitra.app/blog/images/hero-sanjeevani.jpg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/fraunces-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../help.css">
+<link rel="stylesheet" href="../blog.css">
+<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script src="../theme.js" defer></script>
+  <link rel="alternate" type="text/markdown" href="https://ayumitra.app/blog/index.md">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="https://ayumitra.app/" aria-label="Ayumitra home">
+      <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><path d="M31 54C17 51 9 42 9 30C9 20 14 13 21 10C19 22 23 35 31 41Z" class="leaf" fill="#23574B"/><path d="M33 54C47 51 55 42 55 30C55 20 50 13 43 10C45 22 41 35 33 41Z" class="leaf" fill="#23574B"/><circle cx="32" cy="24" r="6.5" class="seed" fill="#C98A2B"/></svg>
+      <span>Ayumitra</span>
+    </a>
+    <nav class="header-nav" aria-label="Main">
+      <a href="https://ayumitra.app/#watch">Watch it work</a>
+      <a href="https://ayumitra.app/safety.html">Safety</a>
+      <a href="https://ayumitra.app/faq.html">Questions</a>
+      <a href="./" aria-current="page">Blog</a>
+      <a href="https://ayumitra.app/pro.html">Pro</a>
+      <span class="header-tools"><button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden><svg class="moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><svg class="sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button><a class="header-cta" href="https://ayumitra.app/#download">Get the app</a></span>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="blog-main">
+  <div class="container">
+    <div class="blog-index-head">
+      <p class="crumb"><a href="https://ayumitra.app/">Home</a> <span aria-hidden="true">/</span> Blog</p>
+      <h1>Notes from building Ayumitra</h1>
+      <p class="doc-lede">Honest engineering reports on private, on-device clinical AI, structured app harnesses, and the open Apache 2.0 models we train and release.</p>
+    </div>
+
+    <ul class="post-list">
+      <li>
+        <a class="post-card" href="sanjeevani-small.html">
+          <img class="post-card-thumb" src="images/hero-sanjeevani.jpg" alt="Minimalist botanical smartphone illustration representing Sanjeevani Small on-device clinical AI" width="1408" height="768">
+          <div>
+            <p class="post-card-meta">
+              <span class="post-tag">Research &amp; Release</span>
+              <time datetime="2026-12-09">9 December 2026</time>
+              <span>· 11 min read</span>
+            </p>
+            <h2>Building Sanjeevani Small: Teaching Gemma 4 to Reason Clinically and Speak JSON on a Phone</h2>
+            <p>How 12 controlled experiments led us away from SFT and cross-model distillation to RLVR + LUFFY with a frozen-base thinking anchor — lifting app harness validity to 99.6% with zero loops at 32K, beating MedGemma 2 E4B in direct mode, and releasing both Apache 2.0 models and our decontaminated dataset publicly.</p>
+            <span class="post-card-cta">Read the full report →</span>
+          </div>
+        </a>
+      </li>
+    </ul>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <p class="made">Ayumitra is made by Kriti Rai in Berlin.</p>
+      <nav aria-label="Footer">
+        <a href="https://ayumitra.app/impressum.html">Impressum</a>
+        <a href="https://ayumitra.app/privacy.html">Privacy policy</a>
+        <a href="https://ayumitra.app/terms.html">Terms</a>
+        <a href="https://ayumitra.app/pro.html">Pro</a>
+        <a href="https://ayumitra.app/safety.html">Safety</a>
+        <a href="https://ayumitra.app/vaccines/">Vaccines</a>
+        <a href="./" aria-current="page">Blog</a>
+        <a href="https://ayumitra.app/help/api-keys.html">Help</a>
+        <a href="https://ayumitra.app/contact.html">Contact</a>
+        <a href="https://x.com/ayumitraai" rel="me">@ayumitraai on X</a>
+      </nav>
+    </div>
+    <p class="fine">Ayumitra helps you understand health records. It isn’t a medical device and doesn’t replace a doctor. In an emergency, call your local emergency number. © 2026 Kriti Rai</p>
+  </div>
+</footer>
+</body>
+</html>

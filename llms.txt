@@ -20,6 +20,8 @@ Each page below is also available as plain Markdown: add `.md` to its address, a
 - [Ayumitra](https://ayumitra.app/index.md): what the app does, privacy, safety, price and download
 - [Ayumitra Pro](https://ayumitra.app/pro.md): the optional subscription: plans, prices, allowance, zero data retention
 - [How Ayumitra checks every answer](https://ayumitra.app/safety.md): the checks before and after the AI answers, and their limits
+- [Blog](https://ayumitra.app/blog/index.md): engineering notes and open clinical AI model releases
+- [Building Sanjeevani Small](https://ayumitra.app/blog/sanjeevani-small.md): how we trained Apache 2.0 on-device clinical models with RLVR + LUFFY and released weights and dataset publicly
 - [Questions about your data](https://ayumitra.app/faq.md): where data is stored, what leaves the phone, training, selling, web search, deleting
 - [Privacy policy](https://ayumitra.app/privacy.md): what is processed, where, and the person's rights
 - [Terms of use](https://ayumitra.app/terms.md): the terms, including what Pro's allowance counts

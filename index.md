@@ -279,11 +279,11 @@ From 15 December 2026
 
 An optional subscription. A stronger AI answers with far more of your records in view than an AI on a phone can hold, on any device, with nothing to set up. It helps most with meal plans, long reports and hard questions, and we keep improving it. Questions aren’t kept afterwards or used to train AI. [What Pro is and what it costs](https://ayumitra.app/pro.md)
 
-Then
+Released
 
 ### Sanjeevani Small
 
-Our own AI models, starting small: open-source models we tune to work inside Ayumitra, with your records, its health library and its safety checks.
+Our own open Apache 2.0 AI models, tuned to work inside Ayumitra with your records, its health library and its safety checks. [Read how we built them](https://ayumitra.app/blog/sanjeevani-small.md)
 
 Later
 
