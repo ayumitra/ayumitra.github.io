@@ -116,7 +116,7 @@
       <p>We set three strict constraints for <b>Sanjeevani Small</b>:</p>
       <ol>
         <li><b>Keep Gemma 4’s native multimodal towers intact.</b> Ayumitra reads photographed lab reports and spoken English questions. We adapt only the language-model linear projections (<code>LoRA r64 / α128</code>), leaving vision and audio encoders completely frozen and merging weights in float32 before saving bfloat16 safetensors.</li>
-        <li><b>Stay 100% Apache 2.0 clean.</b> Upstream <code>google/gemma-4-E2B-it</code> and <code>google/gemma-4-E4B-it</code> carry Apache 2.0. We never distilled from or touched HAI-DEF or restricted medical-teacher weights.</li>
+        <li><b>Stay 100% Apache 2.0 clean in the released checkpoints.</b> Upstream <code>google/gemma-4-E2B-it</code> and <code>google/gemma-4-E4B-it</code> carry Apache 2.0. We did test cross-model distillation from a 26B HAI-DEF medical teacher in early ablations (Section 3), but those runs failed and were discarded — both released checkpoints were trained fresh from base Apache 2.0 Gemma 4 using only verifiable rewards and decontaminated QA data.</li>
         <li><b>Beat every untuned base model on clinical knowledge AND make the app harness rock-solid</b> — measured on a single frozen, strictly decontaminated 32K benchmark with paired statistical tests.</li>
       </ol>
 
