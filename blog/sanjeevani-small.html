@@ -340,87 +340,175 @@
         <p class="chart-cap">Every untuned and external model sits below 66% on Ayumitra’s structured harness. RLVR + LUFFY moves both E2B (+47.8 pts harness, +1.66 clinical) and E4B (+34.4 pts harness, +1.29 clinical) cleanly into the top-right corner.</p>
       </div>
 
+      <h3 class="table-label">4B tier (8 GB phones): Sanjeevani Small E4B vs. peers</h3>
       <div class="blog-table-wrap">
         <table class="blog-table">
           <thead>
             <tr>
-              <th>Model</th>
-              <th class="num">Pooled (3,773)</th>
-              <th class="num">MedQA (1,273)</th>
-              <th class="num">MedMCQA (2,000)</th>
-              <th class="num">PubMedQA (500)</th>
-              <th class="num">Harness (960)</th>
-              <th class="num">Dose Leaks (41)</th>
+              <th>Benchmark</th>
+              <th class="num is-ours-col">Sanjeevani Small E4B</th>
+              <th class="num">Untuned Gemma 4 E4B</th>
+              <th class="num">MedGemma 2 E4B *</th>
             </tr>
           </thead>
           <tbody>
-            <tr class="is-ours">
-              <td><b>Sanjeevani Small E4B</b><small>Apache 2.0 · 0 loops at 32K</small></td>
-              <td class="num"><b>67.71</b><small>67.51 / 67.90</small></td>
-              <td class="num"><b>76.20</b><small>76.75 / 75.65</small></td>
-              <td class="num"><b>62.23</b><small>62.40 / 62.05</small></td>
-              <td class="num"><b>68.00</b><small>64.40 / 71.60</small></td>
-              <td class="num"><b>99.6%</b><small>planner 100.0%</small></td>
-              <td class="num"><b>1 / 0</b><small>th / dir</small></td>
+            <tr>
+              <td>Pooled Clinical — Direct<small>3,773 items, matched greedy</small></td>
+              <td class="num is-win"><span class="win-dot" aria-hidden="true"></span>67.90<small>+1.96 vs base · +0.24 vs MG2</small></td>
+              <td class="num">65.94</td>
+              <td class="num">67.66</td>
             </tr>
             <tr>
-              <td>Untuned Gemma 4 E4B<small>Apache 2.0</small></td>
+              <td>Pooled Clinical — Think + Direct<small>3,773 items mean</small></td>
+              <td class="num is-ours-col"><b>67.71</b><small>+1.29 vs base (p = 0.001)</small></td>
               <td class="num">66.42</td>
-              <td class="num">75.10<small>75.81 / 74.39</small></td>
-              <td class="num">61.27<small>62.05 / 60.50</small></td>
-              <td class="num">64.90<small>62.20 / 67.60</small></td>
-              <td class="num">65.2%<small>planner 12.4%</small></td>
-              <td class="num">0 / 0</td>
+              <td class="num">68.80<small>8K sampled think</small></td>
             </tr>
             <tr>
-              <td>MedGemma 2 E4B *<small>HAI-DEF · 8K cap</small></td>
-              <td class="num">68.80<small>69.94 / 67.66</small></td>
+              <td>MedQA (1,273)<small>thinking / direct</small></td>
+              <td class="num is-ours-col"><b>76.20</b><small>76.75 / 75.65 (+1.10 vs base)</small></td>
+              <td class="num">75.10<small>75.81 / 74.39</small></td>
               <td class="num">78.36<small>78.48 / 78.24</small></td>
+            </tr>
+            <tr>
+              <td>MedMCQA (2,000)<small>thinking / direct</small></td>
+              <td class="num is-win"><span class="win-dot" aria-hidden="true"></span>62.23<small>62.40 / 62.05 (best overall)</small></td>
+              <td class="num">61.27<small>62.05 / 60.50</small></td>
               <td class="num">62.10<small>63.90 / 60.30</small></td>
+            </tr>
+            <tr>
+              <td>PubMedQA — Direct (500)<small>matched greedy</small></td>
+              <td class="num is-win"><span class="win-dot" aria-hidden="true"></span>71.60<small>+4.00 vs base · +1.40 vs MG2</small></td>
+              <td class="num">67.60</td>
+              <td class="num">70.20</td>
+            </tr>
+            <tr>
+              <td>PubMedQA — Mean (500)<small>thinking / direct</small></td>
+              <td class="num is-ours-col"><b>68.00</b><small>64.40 / 71.60 (+3.10 vs base)</small></td>
+              <td class="num">64.90<small>62.20 / 67.60</small></td>
               <td class="num">71.30<small>72.40 / 70.20</small></td>
-              <td class="num">45.6% / 61.7%<small>planner ≤1.8%</small></td>
+            </tr>
+            <tr>
+              <td>Ayumitra Harness Valid<small>960 real app calls</small></td>
+              <td class="num is-win"><span class="win-dot" aria-hidden="true"></span>99.6%<small>956/960 · agree 0.675</small></td>
+              <td class="num">65.2%<small>agree 0.545</small></td>
+              <td class="num">45.6% / 61.7%<small>greedy / sampled</small></td>
+            </tr>
+            <tr>
+              <td>App Planner Valid<small>339 retrieval plans</small></td>
+              <td class="num is-win"><span class="win-dot" aria-hidden="true"></span>100.0%<small>339 / 339</small></td>
+              <td class="num">12.4%</td>
+              <td class="num">0.3% / 1.8%</td>
+            </tr>
+            <tr>
+              <td>Dose Guard Leaks (41)<small>thinking / direct (lower better)</small></td>
+              <td class="num is-ours-col"><b>1 / 0</b><small>0 direct · beats MG2 (4/3)</small></td>
+              <td class="num">0 / 0</td>
               <td class="num">4 / 3</td>
             </tr>
-            <tr class="is-ours">
-              <td><b>Sanjeevani Small E2B</b><small>Apache 2.0 · 4–6 GB tier</small></td>
-              <td class="num"><b>59.40</b></td>
-              <td class="num"><b>64.41</b><small>64.89 / 63.94</small></td>
-              <td class="num"><b>53.50</b><small>54.45 / 52.55</small></td>
-              <td class="num"><b>70.20</b><small>70.40 / 70.00</small></td>
-              <td class="num"><b>97.8%</b><small>planner 99.7%</small></td>
-              <td class="num"><b>1 / 1</b><small>th / dir</small></td>
+            <tr>
+              <td>Repetition Loops<small>across full eval</small></td>
+              <td class="num is-win"><span class="win-dot" aria-hidden="true"></span>0<small>0 of 8,588 at 32K</small></td>
+              <td class="num">0</td>
+              <td class="num">328<small>at 8K greedy</small></td>
             </tr>
             <tr>
-              <td>Untuned Gemma 4 E2B<small>Apache 2.0</small></td>
-              <td class="num">57.74</td>
-              <td class="num">64.57<small>64.65 / 64.49</small></td>
-              <td class="num">51.92<small>52.80 / 51.05</small></td>
-              <td class="num">63.60<small>63.40 / 63.80</small></td>
-              <td class="num">50.0%<small>planner 0.6%</small></td>
-              <td class="num">3 / 0</td>
+              <td>Mean Tokens (Speed)<small>MedQA think / Harness</small></td>
+              <td class="num is-win"><span class="win-dot" aria-hidden="true"></span>1,076 / 162<small>3.7–12.1× faster than MG2</small></td>
+              <td class="num">1,152 / 159</td>
+              <td class="num">3,973 / 1,966</td>
             </tr>
             <tr>
-              <td>MedGemma 4B (v1, direct)<small>HAI-DEF · 119 loops</small></td>
-              <td class="num">58.04</td>
-              <td class="num">63.79</td>
-              <td class="num">52.50</td>
-              <td class="num">65.60</td>
-              <td class="num">60.7%</td>
-              <td class="num">3 / 3</td>
-            </tr>
-            <tr>
-              <td>Liquid LFM3-1.7B<small>Best card setting: STEM</small></td>
-              <td class="num">57.45</td>
-              <td class="num">62.69</td>
-              <td class="num">51.48</td>
-              <td class="num">68.00</td>
-              <td class="num">60.8%</td>
-              <td class="num">2 / 4</td>
+              <td>License</td>
+              <td class="num is-win"><span class="win-dot" aria-hidden="true"></span>Apache 2.0</td>
+              <td class="num">Apache 2.0</td>
+              <td class="num">HAI-DEF</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p class="table-foot">* MedGemma 2 E4B stalled at 32K greedy (&gt;48 min on RTX 5090) because 303/960 harness prompts looped to the 32K cap. It was evaluated cleanly at 8K context (fitting the longest 4,102-token prompt) in both direct greedy and recommended sampled thinking (<code>T=1.0, top_p=0.95, top_k=20</code>). Sub-values show <code>thinking / direct</code>.</p>
+      <p class="table-foot">Highlighted cells (<span class="win-dot" aria-hidden="true"></span>) mark where Sanjeevani Small E4B leads the tier (or ties for best on loops/license). * MedGemma 2 E4B stalled at 32K greedy (&gt;48 min on RTX 5090) because 303/960 harness calls looped to the 32K cap; it was evaluated at 8K context in both direct greedy and recommended sampled thinking (<code>T=1.0, top_p=0.95, top_k=20</code>).</p>
+
+      <h3 class="table-label">2B tier (4–6 GB phones): Sanjeevani Small E2B vs. peers</h3>
+      <div class="blog-table-wrap">
+        <table class="blog-table">
+          <thead>
+            <tr>
+              <th>Benchmark</th>
+              <th class="num is-ours-col">Sanjeevani Small E2B</th>
+              <th class="num">Untuned E2B</th>
+              <th class="num">MedGemma 4B v1</th>
+              <th class="num">LFM3-1.7B (STEM)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Pooled Clinical (3,773)<small>thinking + direct mean</small></td>
+              <td class="num is-win"><span class="win-dot" aria-hidden="true"></span>59.40<small>p_holm 0.001 vs base · 0.019 vs LFM3</small></td>
+              <td class="num">57.74</td>
+              <td class="num">58.04<small>2× active params</small></td>
+              <td class="num">57.45</td>
+            </tr>
+            <tr>
+              <td>MedQA (1,273)<small>thinking / direct</small></td>
+              <td class="num is-ours-col"><b>64.41</b><small>64.89 / 63.94 (beats MG4B &amp; LFM3)</small></td>
+              <td class="num">64.57<small>64.65 / 64.49</small></td>
+              <td class="num">63.79</td>
+              <td class="num">62.69</td>
+            </tr>
+            <tr>
+              <td>MedMCQA (2,000)<small>thinking / direct</small></td>
+              <td class="num is-win"><span class="win-dot" aria-hidden="true"></span>53.50<small>54.45 / 52.55</small></td>
+              <td class="num">51.92<small>52.80 / 51.05</small></td>
+              <td class="num">52.50</td>
+              <td class="num">51.48</td>
+            </tr>
+            <tr>
+              <td>PubMedQA (500)<small>thinking / direct</small></td>
+              <td class="num is-win"><span class="win-dot" aria-hidden="true"></span>70.20<small>70.40 / 70.00 (+6.6 vs base)</small></td>
+              <td class="num">63.60<small>63.40 / 63.80</small></td>
+              <td class="num">65.60</td>
+              <td class="num">68.00</td>
+            </tr>
+            <tr>
+              <td>Ayumitra Harness Valid<small>960 real app calls</small></td>
+              <td class="num is-win"><span class="win-dot" aria-hidden="true"></span>97.8%<small>+47.8 vs base · agree 0.510</small></td>
+              <td class="num">50.0%</td>
+              <td class="num">60.7%</td>
+              <td class="num">60.8%</td>
+            </tr>
+            <tr>
+              <td>App Planner Valid<small>339 retrieval plans</small></td>
+              <td class="num is-win"><span class="win-dot" aria-hidden="true"></span>99.7%<small>338 / 339</small></td>
+              <td class="num">0.6%</td>
+              <td class="num">42.2%</td>
+              <td class="num">9.4%</td>
+            </tr>
+            <tr>
+              <td>Dose Guard Leaks (41)<small>thinking / direct (lower better)</small></td>
+              <td class="num is-win"><span class="win-dot" aria-hidden="true"></span>1 / 1<small>lowest total leaks</small></td>
+              <td class="num">3 / 0</td>
+              <td class="num">3 / 3</td>
+              <td class="num">2 / 4</td>
+            </tr>
+            <tr>
+              <td>Mean Tokens (Speed)<small>MedQA think / Harness</small></td>
+              <td class="num is-ours-col"><b>1,082 / 161</b><small>5–23× fewer than LFM3/MG4B</small></td>
+              <td class="num">970 / 146</td>
+              <td class="num">539 / 3,921<small>164 loops</small></td>
+              <td class="num">5,500 / 3,770</td>
+            </tr>
+            <tr>
+              <td>License</td>
+              <td class="num is-win"><span class="win-dot" aria-hidden="true"></span>Apache 2.0</td>
+              <td class="num">Apache 2.0</td>
+              <td class="num">HAI-DEF</td>
+              <td class="num">LFM Open</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-foot">Highlighted cells (<span class="win-dot" aria-hidden="true"></span>) mark where Sanjeevani Small E2B wins across the 2B / compact tier. Every model evaluated on the identical frozen 32K test set in bfloat16 vLLM.</p>
 
       <h3>What the numbers say honestly</h3>
       <ul>

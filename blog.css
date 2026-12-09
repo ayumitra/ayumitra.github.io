@@ -150,8 +150,25 @@
 .blog-table tbody tr:last-child td { border-bottom: 0; }
 .blog-table tr.is-ours { background: var(--primary-soft); }
 .blog-table tr.is-ours td { color: var(--primary-deep); }
+.blog-table th.is-ours-col {
+  color: var(--primary-deep); background: var(--primary-soft);
+  border-bottom-color: var(--primary);
+}
+.blog-table td.is-ours-col { background: rgba(35, 87, 75, 0.045); }
+.blog-table td.is-win {
+  background: var(--primary-soft); color: var(--primary-deep); font-weight: 700;
+}
+.blog-table td.is-win small { color: var(--primary-deep); opacity: 0.85; }
+.blog-table th:first-child, .blog-table td:first-child { font-weight: 600; min-width: 175px; }
 .blog-table td small { display: block; font-size: 12px; color: var(--ink-soft); font-weight: 400; }
 .blog-table tr.is-ours td small { color: var(--primary-deep); opacity: 0.82; }
+.win-dot {
+  display: inline-block; width: 7px; height: 7px; border-radius: 50%;
+  background: var(--primary); margin-right: 6px; vertical-align: 1px;
+}
+.table-label {
+  margin: 28px 0 6px; font-family: var(--display); font-weight: 500; font-size: 1.25rem;
+}
 .table-foot { margin: 8px 0 24px; font-size: 13px; line-height: 1.5; color: var(--ink-soft); }
 
 /* Experiment outcome pills & cards */

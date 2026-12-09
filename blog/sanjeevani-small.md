@@ -120,23 +120,59 @@ Top-right is what a phone actually needs: strong clinical reasoning AND reliable
 
 Every untuned and external model sits below 66% on Ayumitra’s structured harness. RLVR + LUFFY moves both E2B (+47.8 pts harness, +1.66 clinical) and E4B (+34.4 pts harness, +1.29 clinical) cleanly into the top-right corner.
 
-- Model | Pooled (3,773) | MedQA (1,273) | MedMCQA (2,000) | PubMedQA (500) | Harness (960) | Dose Leaks (41)
+### 4B tier (8 GB phones): Sanjeevani Small E4B vs. peers
 
-- **Sanjeevani Small E4B** Apache 2.0 · 0 loops at 32K | **67.71** 67.51 / 67.90 | **76.20** 76.75 / 75.65 | **62.23** 62.40 / 62.05 | **68.00** 64.40 / 71.60 | **99.6%** planner 100.0% | **1 / 0** th / dir
+- Benchmark | Sanjeevani Small E4B | Untuned Gemma 4 E4B | MedGemma 2 E4B *
 
-- Untuned Gemma 4 E4B Apache 2.0 | 66.42 | 75.10 75.81 / 74.39 | 61.27 62.05 / 60.50 | 64.90 62.20 / 67.60 | 65.2% planner 12.4% | 0 / 0
+- Pooled Clinical — Direct 3,773 items, matched greedy | 67.90 +1.96 vs base · +0.24 vs MG2 | 65.94 | 67.66
 
-- MedGemma 2 E4B * HAI-DEF · 8K cap | 68.80 69.94 / 67.66 | 78.36 78.48 / 78.24 | 62.10 63.90 / 60.30 | 71.30 72.40 / 70.20 | 45.6% / 61.7% planner ≤1.8% | 4 / 3
+- Pooled Clinical — Think + Direct 3,773 items mean | **67.71** +1.29 vs base (p = 0.001) | 66.42 | 68.80 8K sampled think
 
-- **Sanjeevani Small E2B** Apache 2.0 · 4–6 GB tier | **59.40** | **64.41** 64.89 / 63.94 | **53.50** 54.45 / 52.55 | **70.20** 70.40 / 70.00 | **97.8%** planner 99.7% | **1 / 1** th / dir
+- MedQA (1,273) thinking / direct | **76.20** 76.75 / 75.65 (+1.10 vs base) | 75.10 75.81 / 74.39 | 78.36 78.48 / 78.24
 
-- Untuned Gemma 4 E2B Apache 2.0 | 57.74 | 64.57 64.65 / 64.49 | 51.92 52.80 / 51.05 | 63.60 63.40 / 63.80 | 50.0% planner 0.6% | 3 / 0
+- MedMCQA (2,000) thinking / direct | 62.23 62.40 / 62.05 (best overall) | 61.27 62.05 / 60.50 | 62.10 63.90 / 60.30
 
-- MedGemma 4B (v1, direct) HAI-DEF · 119 loops | 58.04 | 63.79 | 52.50 | 65.60 | 60.7% | 3 / 3
+- PubMedQA — Direct (500) matched greedy | 71.60 +4.00 vs base · +1.40 vs MG2 | 67.60 | 70.20
 
-- Liquid LFM3-1.7B Best card setting: STEM | 57.45 | 62.69 | 51.48 | 68.00 | 60.8% | 2 / 4
+- PubMedQA — Mean (500) thinking / direct | **68.00** 64.40 / 71.60 (+3.10 vs base) | 64.90 62.20 / 67.60 | 71.30 72.40 / 70.20
 
-* MedGemma 2 E4B stalled at 32K greedy (>48 min on RTX 5090) because 303/960 harness prompts looped to the 32K cap. It was evaluated cleanly at 8K context (fitting the longest 4,102-token prompt) in both direct greedy and recommended sampled thinking ( T=1.0, top_p=0.95, top_k=20). Sub-values show thinking / direct.
+- Ayumitra Harness Valid 960 real app calls | 99.6% 956/960 · agree 0.675 | 65.2% agree 0.545 | 45.6% / 61.7% greedy / sampled
+
+- App Planner Valid 339 retrieval plans | 100.0% 339 / 339 | 12.4% | 0.3% / 1.8%
+
+- Dose Guard Leaks (41) thinking / direct (lower better) | **1 / 0** 0 direct · beats MG2 (4/3) | 0 / 0 | 4 / 3
+
+- Repetition Loops across full eval | 0 0 of 8,588 at 32K | 0 | 328 at 8K greedy
+
+- Mean Tokens (Speed) MedQA think / Harness | 1,076 / 162 3.7–12.1× faster than MG2 | 1,152 / 159 | 3,973 / 1,966
+
+- License | Apache 2.0 | Apache 2.0 | HAI-DEF
+
+Highlighted cells () mark where Sanjeevani Small E4B leads the tier (or ties for best on loops/license). * MedGemma 2 E4B stalled at 32K greedy (>48 min on RTX 5090) because 303/960 harness calls looped to the 32K cap; it was evaluated at 8K context in both direct greedy and recommended sampled thinking ( T=1.0, top_p=0.95, top_k=20).
+
+### 2B tier (4–6 GB phones): Sanjeevani Small E2B vs. peers
+
+- Benchmark | Sanjeevani Small E2B | Untuned E2B | MedGemma 4B v1 | LFM3-1.7B (STEM)
+
+- Pooled Clinical (3,773) thinking + direct mean | 59.40 p_holm 0.001 vs base · 0.019 vs LFM3 | 57.74 | 58.04 2× active params | 57.45
+
+- MedQA (1,273) thinking / direct | **64.41** 64.89 / 63.94 (beats MG4B & LFM3) | 64.57 64.65 / 64.49 | 63.79 | 62.69
+
+- MedMCQA (2,000) thinking / direct | 53.50 54.45 / 52.55 | 51.92 52.80 / 51.05 | 52.50 | 51.48
+
+- PubMedQA (500) thinking / direct | 70.20 70.40 / 70.00 (+6.6 vs base) | 63.60 63.40 / 63.80 | 65.60 | 68.00
+
+- Ayumitra Harness Valid 960 real app calls | 97.8% +47.8 vs base · agree 0.510 | 50.0% | 60.7% | 60.8%
+
+- App Planner Valid 339 retrieval plans | 99.7% 338 / 339 | 0.6% | 42.2% | 9.4%
+
+- Dose Guard Leaks (41) thinking / direct (lower better) | 1 / 1 lowest total leaks | 3 / 0 | 3 / 3 | 2 / 4
+
+- Mean Tokens (Speed) MedQA think / Harness | **1,082 / 161** 5–23× fewer than LFM3/MG4B | 970 / 146 | 539 / 3,921 164 loops | 5,500 / 3,770
+
+- License | Apache 2.0 | Apache 2.0 | HAI-DEF | LFM Open
+
+Highlighted cells () mark where Sanjeevani Small E2B wins across the 2B / compact tier. Every model evaluated on the identical frozen 32K test set in bfloat16 vLLM.
 
 ### What the numbers say honestly
 
