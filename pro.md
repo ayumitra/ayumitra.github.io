@@ -225,8 +225,7 @@ Pick monthly or yearly. The App Store or Google Play takes the payment. New subs
 
 Pro belongs to your email address, so you can sign in with it on your other phones and tablets, and your partner can too.
 
-**iPhone and iPad** Coming soon to the App Store
-
+[**iPhone and iPad** Download on the App Store](https://apps.apple.com/app/id6833025915)
 [**Android** Get it on Google Play](https://play.google.com/store/apps/details?id=app.ayumitra.ayumitra)
 
 Pro starts on 15 December 2026. You need to be 16 or older.

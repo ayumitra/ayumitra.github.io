@@ -5,8 +5,7 @@ URL: https://ayumitra.app/
 
 Ayumitra keeps each person’s reports, medicines, vaccines and appointments, and the readings their phone and watch record, on your phone. Ask anything in plain words and see where every answer came from.
 
-**iPhone and iPad** Coming soon to the App Store
-
+[**iPhone and iPad** Download on the App Store](https://apps.apple.com/app/id6833025915)
 [**Android** Get it on Google Play](https://play.google.com/store/apps/details?id=app.ayumitra.ayumitra)
 
 The AI runs on your phone. No account, no ads.
@@ -325,11 +324,10 @@ A stronger AI answers, with nothing to set up and no key. Zero data retention: a
 
 For Android, iPhone and iPad, in the EU, India and the USA.
 
-**iPhone and iPad** Coming soon to the App Store
-
+[**iPhone and iPad** Download on the App Store](https://apps.apple.com/app/id6833025915)
 [**Android** Get it on Google Play](https://play.google.com/store/apps/details?id=app.ayumitra.ayumitra)
 
-The app installs on Android 9 or later, on phones with at least 3 GB of memory (not Android Go phones). Because the AI runs on the device, it needs a recent one: an Android phone with 8 GB of memory, or an iPhone or iPad with 6 GB, and about 6 GB free. The model, about 2.6 GB, downloads over Wi‑Fi the first time, or over mobile data if you choose. On other devices everything else works, and answers can come from a cloud model of your choice with your own key.
+The app installs on Android 9 or later, on phones with at least 3 GB of memory (not Android Go phones), and on iPhone and iPad with iOS or iPadOS 16 or later. Because the AI runs on the device, it needs a recent one: an Android phone with 8 GB of memory, or an iPhone or iPad with 6 GB, and about 6 GB free. The model, about 2.6 GB, downloads over Wi‑Fi the first time, or over mobile data if you choose. On other devices everything else works, and answers can come from a cloud model of your choice with your own key.
 
 ## Write to us
 
