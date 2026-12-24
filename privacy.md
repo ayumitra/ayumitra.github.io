@@ -7,7 +7,7 @@ URL: https://ayumitra.app/privacy.html
 
 Ayumitra keeps your family’s health records on your phone, encrypted. They are never sent to us, unless you email us something yourself or use Ayumitra Pro, the optional service you can try for free or subscribe to. This page explains what that means for the app and for this website.
 
-Last updated: 1 December 2026
+Last updated: 24 December 2026
 
 ## Who is responsible
 
@@ -29,7 +29,7 @@ Full details are in the [Impressum](https://ayumitra.app/impressum.md).
 
 - The app stores everything in an encrypted vault on your phone or tablet, and on a device that can run it, its AI runs there too.
 
-- The app contacts other companies only for what you choose: downloading its AI models, built-in web search if you turn it on, a cloud AI model or web search with your own key, a decision model when a cloud model or Pro answers, looking up a packaged food by its barcode or a US medicine pack by its product number, importing from Health Connect or Apple Health, and health advice for a country you travel to. Each is described below.
+- The app contacts other companies only for what you choose: downloading its AI models, built-in web search if you turn it on, a cloud AI model or web search with your own key, a decision model when a cloud model or Pro answers, looking up a packaged food by its barcode or a US medicine pack by its product number, importing from Health Connect or Apple Health, finding a doctor or hospital near you when you ask, and health advice for a country you travel to. Each is described below.
 
 - Web searches never include the names of the people in your profiles, dates, ages, readings, email addresses, phone numbers or links: the app checks every search before it is sent and withholds one that has any of these.
 
@@ -49,7 +49,7 @@ On a phone or tablet that can run it, reading reports and answering questions ha
 
 ### Downloading the AI models
 
-The first time you set up Ayumitra, it downloads its model files (about 2.6 GB and 165 MB) from Hugging Face, Inc. (USA). Like any download, this shares your phone’s IP address and the request with Hugging Face, which may process it in the USA. No health data, name or other record is sent. If you use voice notes, the app also downloads a speech model once (about 682 MB) from Hugging Face in the same way, on Wi‑Fi unless you choose mobile data too. The legal basis is Art. 6(1)(b) GDPR: the download is needed for the app, or for voice notes, to work.
+The first time you set up Ayumitra, it downloads its model files (about 3.1 GB and 165 MB) from Hugging Face, Inc. (USA). Like any download, this shares your phone’s IP address and the request with Hugging Face, which may process it in the USA. No health data, name or other record is sent. If you use voice notes, the app also downloads a speech model once (about 682 MB) from Hugging Face in the same way, on Wi‑Fi unless you choose mobile data too. The legal basis is Art. 6(1)(b) GDPR: the download is needed for the app, or for voice notes, to work.
 
 ### A cloud AI model, only if you turn it on
 
@@ -109,6 +109,16 @@ Built-in search is off until you turn it on, during set-up or in Settings › Lo
 
 If you add a key for Brave Search or Tavily, the app can look up general public information, such as a medicine’s label or a guideline, with that service: Brave Software, Inc. (USA), or AlphaAI Technologies Inc., doing business as Tavily (USA). With both keys saved, each search goes to the one you picked, never to both. The AI proposes the search words (for a medicine you look up, its name as you typed it), and the app checks each search before it is sent: a search with the name of anyone in your profiles, however it is spelt, a date, an age, a reading or another number about a person, an email address, a phone number or a link is not sent. The service receives your IP address and the search words; Tavily says it may keep the questions it receives and use them to improve its service. The legal basis is your consent (Art. 6(1)(a) GDPR, and Art. 9(2)(a) GDPR where a search could reveal something about health), given by adding the key. Removing the key stops searches with that service; while web search is on, built-in search answers instead. To stop all searching, turn web search off in Settings › Looking things up.
 
+### Finding a doctor nearby, only when you ask
+
+With Ayumitra Pro and web search on, or with your own Brave Search key, the app can look for doctors and hospitals near you. It asks you before the first search. Brave Search (Brave Software, Inc., USA) then receives the kind of doctor and your device’s location, rounded to about 100 metres, or the area you type. It then receives the names and towns of the places found, to look for their reviews. Your name, your question and your records are not part of these searches.
+
+Your location is read once per search, and neither the app nor our server keeps it. The places found stay in your chat, on your device. With Pro, the search goes through our server, so Brave doesn’t see your IP address; with your own key, it does. Brave keeps a record of searches for up to 90 days.
+
+Without either, the app only opens your device’s maps app with the search filled in. The maps app’s own privacy policy applies there.
+
+The legal basis is your consent (Art. 6(1)(a) GDPR, and Art. 9(2)(a) GDPR where a search could reveal something about health). You can withdraw it at any time by turning web search off, and you can turn location off in your device’s settings.
+
 ### Health Connect and Apple Health
 
 Only when you tap Import and allow it, the app reads the last 30 days of weight, height, blood pressure, oxygen, temperature, heart rate, resting heart rate, blood sugar, daily steps and sleep from Health Connect (Android) or Apple Health (iPhone and iPad) into your own profile (the one marked Me), on the device. No other profile takes them. Each reading keeps the name of the app that recorded it.
@@ -139,7 +149,7 @@ When you send a voice note, its words are written out on your phone and sent to 
 
 ### Permissions
 
-The app asks for each permission only when you use the feature that needs it: the camera and photos to add reports, the microphone for voice notes and voice input (speech is written out on the phone), notifications for reminders (on the lock screen they say only that you have a health reminder, unless you turn on “Show what a reminder is about” in Settings › Reminders), health data for imports, and the local network to share a child’s profile with the other parent’s phone. Call buttons open your phone’s own dialler.
+The app asks for each permission only when you use the feature that needs it: the camera and photos to add reports, the microphone for voice notes and voice input (speech is written out on the phone), notifications for reminders (on the lock screen they say only that you have a health reminder, unless you turn on “Show what a reminder is about” in Settings › Reminders), health data for imports, your location when you ask to find a doctor or hospital nearby, and the local network to share a child’s profile with the other parent’s phone. Call buttons open your phone’s own dialler.
 
 ### No tracking
 
