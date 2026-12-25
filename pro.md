@@ -145,7 +145,7 @@ BackupGPT-6 Luna.
 
 AnswersClaude Sonnet 5.5 (Anthropic), thinking before it answers, run by Amazon Web Services on Amazon Bedrock in the EU.
 
-BackupKimi K3.1 (Moonshot AI) on Amazon Bedrock’s global route, so that answer may come from any AWS region worldwide; then as a medium question is answered. Neither Anthropic nor Moonshot AI receives anything.
+BackupDeepSeek V4.1 Flash (DeepSeek), through OpenRouter; then as a medium question is answered. Anthropic receives nothing.
 
 ### Reports and photos
 
