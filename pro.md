@@ -149,7 +149,7 @@ BackupKimi K3.1 (Moonshot AI) on Amazon Bedrock’s global route, so that answer
 
 ### Reports and photos
 
-AnswersQwen3-VL 235B (Alibaba’s Qwen), run by Amazon Web Services in Frankfurt, Germany.
+AnswersClaude Haiku 5.5 (Anthropic), answering straight away, run by Amazon Web Services on Amazon Bedrock in the EU. Anthropic receives nothing.
 
 BackupNone on our side: the app says so and offers another way to read it.
 
