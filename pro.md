@@ -141,7 +141,13 @@ AnswersDeepSeek V4.1 Flash (DeepSeek), through OpenRouter.
 
 BackupGPT-6 Luna.
 
-### The same, after agreeing to Pro’s terms version 3
+### The same, after agreeing to Pro’s terms version 4
+
+AnswersClaude Sonnet 5.6 (Anthropic), thinking before it answers, run by Amazon Web Services on Amazon Bedrock; the answer may come from any AWS region worldwide.
+
+BackupClaude Sonnet 5.5 (Anthropic) on Amazon Bedrock in the EU, then GPT-6 Luna. Anthropic receives nothing.
+
+### The same, on Pro’s terms version 3
 
 AnswersClaude Sonnet 5.5 (Anthropic), thinking before it answers, run by Amazon Web Services on Amazon Bedrock in the EU.
 
@@ -157,9 +163,9 @@ BackupNone on our side: the app says so and offers another way to read it.
 
 AnswersA decision model by Perplexity AI, through OpenRouter, in the USA.
 
-BackupAfter agreeing to Pro’s terms version 3: Microsoft’s decision model, run by Microsoft Azure, through OpenRouter, so that decision may come from any Azure region worldwide. Without either, the app goes on with its own checks.
+BackupAfter agreeing to Pro’s terms version 3 or later: Microsoft’s decision model, run by Microsoft Azure, through OpenRouter, so that decision may come from any Azure region worldwide. Without either, the app goes on with its own checks.
 
-OpenRouter, Inc. (USA) passes each request only to companies that keep nothing after the answer. Models change as better ones come; when they do, this page and the [privacy policy](https://ayumitra.app/privacy.md#pro) change first. Checked on 30 November 2026.
+OpenRouter, Inc. (USA) passes each request only to companies that keep nothing after the answer. Models change as better ones come; when they do, this page and the [privacy policy](https://ayumitra.app/privacy.md#pro) change first. Checked on 28 December 2026.
 
 ## What stays free
 
