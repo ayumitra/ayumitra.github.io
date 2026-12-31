@@ -208,6 +208,30 @@ If the answer contains a dose, or advice to start, stop or change a medicine, th
 
 **The checks lower the risk. They can’t catch everything.** Before every release they are tested with more than 80 hard situations. [How Ayumitra checks every answer](https://ayumitra.app/safety.md)
 
+## It comes with its own AI: Sanjeevani Small
+
+An improved version of Gemma 4 E2B, Google’s open model for phones, which we trained further just for Ayumitra. It’s the AI that runs on your phone, and it’s free.
+
+Replies the app could use, in our test of 960 of its own tasks
+
+### Trained for this app’s work
+
+Planning an answer, reading a prescription, logging a meal and keeping health memory: it learned the tasks Ayumitra gives it every day.
+
+### On your phone, offline
+
+One download of about 3.1 GB. After that it reads and answers without a connection, on a phone that can run it.
+
+### Still checked by the app
+
+No AI is always right, ours included. The app checks its answers for warning signs and doses, as it does for any AI. [How the checks work]
+
+### Open, with its results
+
+Anyone can download it under the Apache 2.0 licence. On general medical questions it scores about the same as the model it’s built on. [Read the full results](https://blogs.ayumitra.app/sanjeevani-small-indian-languages.html)
+
+Set up Ayumitra with Gemma 4 earlier? Update the app, and Home offers the switch.
+
 ## Your records are yours to control
 
 There’s no account and no Ayumitra server holding your health records. In practice:
@@ -264,7 +288,7 @@ Ayumitra is that app, now for your family too.
 
 ## Where Ayumitra is going
 
-The app stays free, with every feature. Next, we’ll run the AI for people who’d rather not manage it, and then build our own models for Ayumitra.
+The app stays free, with every feature. We run the AI for people who’d rather not manage it, and we build our own models for Ayumitra. The first one is already in the app.
 
 Today
 
@@ -278,11 +302,11 @@ From 15 December 2026
 
 An optional subscription. A stronger AI answers with far more of your records in view than an AI on a phone can hold, on any device, with nothing to set up. It helps most with meal plans, long reports and hard questions, and we keep improving it. Questions aren’t kept afterwards or used to train AI. [What Pro is and what it costs](https://ayumitra.app/pro.md)
 
-Released
+Now in the app
 
 ### Sanjeevani Small
 
-Our own open Apache 2.0 AI models, tuned to work inside Ayumitra with your records, its health library and its safety checks. [Read how we built them](https://ayumitra.app/blog/sanjeevani-small.md)
+The AI on your phone is now our own: an improved Gemma 4 E2B, trained for Ayumitra and open to everyone under Apache 2.0. [What it does better]
 
 Later
 
@@ -290,7 +314,7 @@ Later
 
 The most capable open-source models, tuned the same way. The aim is faster and better answers to health questions than the leading AI models give.
 
-Sanjeevani is a plan, without dates yet. Every feature stays in the free app.
+Sanjeevani Large is a plan, without a date yet. Every feature stays in the free app.
 
 ## What Ayumitra isn’t
 
@@ -302,7 +326,7 @@ Sanjeevani is a plan, without dates yet. Every feature stays in the free app.
 
 ## Free, with every feature
 
-No feature will ever be paywalled. All we’ll ever sell is Ayumitra Pro, where we run the AI for you, and, later, Sanjeevani, our own AI models trained for Ayumitra. Nothing else.
+No feature will ever be paywalled. All we’ll ever sell is Ayumitra Pro, where we run the AI for you, and, later, Sanjeevani, our own AI models trained for Ayumitra. Nothing else. Sanjeevani Small, on your phone, is part of the free app.
 
 ### Ayumitra
 
@@ -327,7 +351,7 @@ For Android, iPhone and iPad, in the EU, India and the USA.
 [**iPhone and iPad** Download on the App Store](https://apps.apple.com/app/id6833025915)
 [**Android** Get it on Google Play](https://play.google.com/store/apps/details?id=app.ayumitra.ayumitra)
 
-The app installs on Android 9 or later, on phones with more than 4 GB of memory (not Android Go phones), and on iPhone and iPad with iOS or iPadOS 16 or later. Because the AI runs on the device, it needs a recent one: an Android phone with 8 GB of memory, or an iPhone or iPad with 6 GB, and about 7 GB free (6 GB on iPhone and iPad). The model, about 3.1 GB, downloads over Wi‑Fi the first time, or over mobile data if you choose. On other devices everything else works, and answers can come from a cloud model of your choice with your own key.
+The app installs on Android 9 or later, on phones with more than 4 GB of memory (not Android Go phones), and on iPhone and iPad with iOS or iPadOS 16 or later. Because the AI runs on the device, it needs a recent one: an Android phone with 8 GB of memory, or an iPhone or iPad with 6 GB, and about 7 GB free (6 GB on iPhone and iPad). The model, Sanjeevani Small (about 3.1 GB), downloads over Wi‑Fi the first time, or over mobile data if you choose. On other devices everything else works, and answers can come from a cloud model of your choice with your own key.
 
 ## Write to us
 

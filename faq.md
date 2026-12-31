@@ -23,7 +23,7 @@ With Ayumitra Pro, what you send passes through our server to the AI that answer
 
 It depends on who answers, and you choose:
 
-- **The AI on your phone (Gemma):** your question and your records are read on the phone, and nothing about them is sent. The only exception is what you turn on yourself, such as web search, which sends only general search words.
+- **The AI on your phone (Sanjeevani Small, or Gemma 4 on an earlier setup):** your question and your records are read on the phone, and nothing about them is sent. The only exception is what you turn on yourself, such as web search, which sends only general search words.
 - **Ayumitra Pro:** your question, and the parts of your records needed to answer it, go through our server to AI models that keep nothing after the answer (zero data retention). The names of the people in your profiles are swapped for made-up ones first.
 - **A cloud AI with your own key:** it goes from your phone straight to the provider you chose, under your own account with them. Their terms decide what they keep and how they use it, so check them.
 

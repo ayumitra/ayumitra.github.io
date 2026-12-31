@@ -648,6 +648,19 @@ p { text-wrap: pretty; }
 @media (max-width: 1000px) { .trust { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .trust { grid-template-columns: minmax(0, 1fr); gap: 24px; } }
 
+/* Our own on-device model: two measured bars, then four facts */
+.own-model { padding-block: 0 112px; }
+.own-test { margin: 0 0 52px; max-width: 46rem; }
+.own-test figcaption { font-weight: 600; margin-bottom: 18px; }
+.own-test dl { margin: 0; display: grid; gap: 18px; }
+.own-test dt { color: var(--ink-soft); font-size: 15.5px; }
+.own-test .is-ours dt { color: var(--ink); font-weight: 600; }
+.own-test dd { margin: 6px 0 0; display: flex; align-items: center; gap: 14px; }
+.own-test dd b { flex: none; width: 4.2rem; font-family: var(--display); font-size: 1.35rem; font-weight: 500; font-variant-numeric: tabular-nums; }
+.own-bar { flex: 1; height: 14px; border-radius: 3px; background: linear-gradient(var(--line-strong), var(--line-strong)) 0 0 / var(--v) 100% no-repeat, var(--muted); }
+.own-test .is-ours .own-bar { background-image: linear-gradient(var(--primary), var(--primary)); }
+.own-switch { margin: 36px 0 0; color: var(--ink-soft); font-size: 15.5px; }
+
 /* ---- Privacy: the one dark band --------------------------------------- */
 .privacy { background: var(--band); color: var(--on-dark); padding-block: 104px; }
 .privacy .section-head h2 { color: var(--on-band); }

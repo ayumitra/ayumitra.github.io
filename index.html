@@ -639,6 +639,43 @@
     </div>
   </section>
 
+  <!-- The on-device model. The two figures are the frozen app-harness test in
+       the linked report; change them only with it. -->
+  <section class="own-model" id="sanjeevani" aria-labelledby="own-model-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="own-model-title">It comes with its own AI: Sanjeevani Small</h2>
+        <p>An improved version of Gemma 4 E2B, Google’s open model for phones, which we trained further just for Ayumitra. It’s the AI that runs on your phone, and it’s free.</p>
+      </div>
+      <figure class="own-test">
+        <figcaption>Replies the app could use, in our test of 960 of its own tasks</figcaption>
+        <dl>
+          <div class="is-ours"><dt>Sanjeevani Small</dt><dd><span class="own-bar" style="--v:98.4%"></span><b>98.4%</b></dd></div>
+          <div><dt>Gemma 4 E2B, before our training</dt><dd><span class="own-bar" style="--v:50%"></span><b>50.0%</b></dd></div>
+        </dl>
+      </figure>
+      <div class="trust">
+        <div>
+          <h3>Trained for this app’s work</h3>
+          <p>Planning an answer, reading a prescription, logging a meal and keeping health memory: it learned the tasks Ayumitra gives it every day.</p>
+        </div>
+        <div>
+          <h3>On your phone, offline</h3>
+          <p>One download of about 3.1 GB. After that it reads and answers without a connection, on a phone that can run it.</p>
+        </div>
+        <div>
+          <h3>Still checked by the app</h3>
+          <p>No AI is always right, ours included. The app checks its answers for warning signs and doses, as it does for any AI. <a href="#safety">How the checks work</a></p>
+        </div>
+        <div>
+          <h3>Open, with its results</h3>
+          <p>Anyone can download it under the Apache 2.0 licence. On general medical questions it scores about the same as the model it’s built on. <a href="https://blogs.ayumitra.app/sanjeevani-small-indian-languages.html">Read the full results</a></p>
+        </div>
+      </div>
+      <p class="own-switch">Set up Ayumitra with Gemma 4 earlier? Update the app, and Home offers the switch.</p>
+    </div>
+  </section>
+
   <!-- Privacy: what "yours to control" means in practice -->
   <section class="privacy" id="privacy" aria-labelledby="privacy-title">
     <div class="container">
@@ -679,7 +716,7 @@
     <div class="container">
       <div class="section-head">
         <h2 id="next-title">Where Ayumitra is going</h2>
-        <p>The app stays free, with every feature. Next, we’ll run the AI for people who’d rather not manage it, and then build our own models for Ayumitra.</p>
+        <p>The app stays free, with every feature. We run the AI for people who’d rather not manage it, and we build our own models for Ayumitra. The first one is already in the app.</p>
       </div>
       <ol class="path">
         <li class="stop is-now">
@@ -693,9 +730,9 @@
           <p>An optional subscription. A stronger AI answers with far more of your records in view than an AI on a phone can hold, on any device, with nothing to set up. It helps most with meal plans, long reports and hard questions, and we keep improving it. Questions aren’t kept afterwards or used to train AI. <a href="pro.html">What Pro is and what it costs</a></p>
         </li>
         <li class="stop is-now">
-          <p class="when">Released</p>
+          <p class="when">Now in the app</p>
           <h3>Sanjeevani Small</h3>
-          <p>Our own open Apache 2.0 AI models, tuned to work inside Ayumitra with your records, its health library and its safety checks. <a href="blog/sanjeevani-small.html">Read how we built them</a></p>
+          <p>The AI on your phone is now our own: an improved Gemma 4 E2B, trained for Ayumitra and open to everyone under Apache 2.0. <a href="#sanjeevani">What it does better</a></p>
         </li>
         <li class="stop">
           <p class="when">Later</p>
@@ -703,7 +740,7 @@
           <p>The most capable open-source models, tuned the same way. The aim is faster and better answers to health questions than the leading AI models give.</p>
         </li>
       </ol>
-      <p class="path-note">Sanjeevani is a plan, without dates yet. Every feature stays in the free app.</p>
+      <p class="path-note">Sanjeevani Large is a plan, without a date yet. Every feature stays in the free app.</p>
     </div>
   </section>
 
@@ -724,7 +761,7 @@
     <div class="container">
       <div class="section-head">
         <h2 id="plans-title">Free, with every feature</h2>
-        <p>No feature will ever be paywalled. All we’ll ever sell is Ayumitra Pro, where we run the AI for you, and, later, Sanjeevani, our own AI models trained for Ayumitra. Nothing else.</p>
+        <p>No feature will ever be paywalled. All we’ll ever sell is Ayumitra Pro, where we run the AI for you, and, later, Sanjeevani, our own AI models trained for Ayumitra. Nothing else. Sanjeevani Small, on your phone, is part of the free app.</p>
       </div>
       <div class="plan-list">
         <article class="plan">
@@ -764,7 +801,7 @@
             <span><strong>Android</strong><small>Get it on Google Play</small></span>
           </a>
         </div>
-        <p class="needs">The app installs on Android 9 or later, on phones with more than 4 GB of memory (not Android Go phones), and on iPhone and iPad with iOS or iPadOS 16 or later. Because the AI runs on the device, it needs a recent one: an Android phone with 8 GB of memory, or an iPhone or iPad with 6 GB, and about 7 GB free (6 GB on iPhone and iPad). The model, about 3.1 GB, downloads over Wi‑Fi the first time, or over mobile data if you choose. On other devices everything else works, and answers can come from a cloud model of your choice with your own key.</p>
+        <p class="needs">The app installs on Android 9 or later, on phones with more than 4 GB of memory (not Android Go phones), and on iPhone and iPad with iOS or iPadOS 16 or later. Because the AI runs on the device, it needs a recent one: an Android phone with 8 GB of memory, or an iPhone or iPad with 6 GB, and about 7 GB free (6 GB on iPhone and iPad). The model, Sanjeevani Small (about 3.1 GB), downloads over Wi‑Fi the first time, or over mobile data if you choose. On other devices everything else works, and answers can come from a cloud model of your choice with your own key.</p>
       </div>
     </div>
     </div>
